@@ -3,21 +3,29 @@
 from __future__ import annotations
 
 import json
+import os
 import time
 from pathlib import Path
 from typing import Any, Dict, Optional, Tuple
 
 import torch
 import torch.nn as nn
+import torch.nn.functional as F
 from PIL import Image
 from transformers import AutoProcessor
 
 from spotless_arms.models.latent_core import (
     DEFAULT_MODEL_ID,
+    DualModeAdapterBank,
     SpotlessLatentAdapter,
     load_minicpm_4bit,
     load_spotless_adapter,
     to_device,
+)
+from spotless_arms.models.tiers import (
+    SpotlessMode,
+    get_checkpoint_dir,
+    load_versioned_checkpoint,
 )
 
 
@@ -33,20 +41,32 @@ MOTOR_DIM_NAMES = (
 DEFAULT_MOTOR_HEAD_PATH = (
     Path(__file__).resolve().parents[2] / "checkpoints" / "best_motor_head.pt"
 )
-DEFAULT_MOTOR_HEAD_CANDIDATES = (
-    Path("checkpoints") / "best_motor_head.pt",
-    DEFAULT_MOTOR_HEAD_PATH,
-    Path("/home/rutytoi/Documents/ChienGPT/spotless-arms/checkpoints/best_motor_head.pt"),
-)
 _AUTO_MOTOR_HEAD = "__auto__"
 
 
-def resolve_motor_head_path(motor_head_path: Optional[str] = _AUTO_MOTOR_HEAD) -> Optional[Path]:
-    """Resolve MotorHead checkpoint preferring local ./checkpoints/best_motor_head.pt."""
+def resolve_motor_head_path(
+    motor_head_path: Optional[str] = _AUTO_MOTOR_HEAD,
+    tier: Optional[str] = None,
+) -> Optional[Path]:
+    """Resolve MotorHead checkpoint using env overrides and repo-relative dirs."""
     if motor_head_path is None:
         return None
     if motor_head_path == _AUTO_MOTOR_HEAD:
-        for candidate in DEFAULT_MOTOR_HEAD_CANDIDATES:
+        ckpt_dir = get_checkpoint_dir()
+        candidates = []
+        env_mh = os.environ.get("SPOTLESS_MOTOR_HEAD_CKPT")
+        if env_mh:
+            candidates.append(Path(env_mh))
+        if tier and tier != "legacy":
+            candidates.append(ckpt_dir / f"spotless_{tier}_motor_head.pt")
+        candidates.extend(
+            [
+                Path("checkpoints") / "best_motor_head.pt",
+                DEFAULT_MOTOR_HEAD_PATH,
+                ckpt_dir / "best_motor_head.pt",
+            ]
+        )
+        for candidate in candidates:
             p = candidate.expanduser()
             if p.is_file():
                 return p
@@ -204,10 +224,17 @@ class SpotlessVLA(nn.Module):
         adapter: SpotlessLatentAdapter,
         motor_head: Optional[MotorHead] = None,
         processor: Optional[AutoProcessor] = None,
+        reason_adapter: Optional[SpotlessLatentAdapter] = None,
+        active_mode: SpotlessMode = "motor",
     ) -> None:
         super().__init__()
         self.vlm = base_vlm
-        self.adapter = adapter
+        self.adapter_bank = DualModeAdapterBank(
+            motor_adapter=adapter,
+            reason_adapter=reason_adapter,
+            active_mode=active_mode,
+        )
+        self.adapter = self.adapter_bank.current()
         self.processor = processor
 
         adapter_param = next(self.adapter.parameters())
@@ -223,21 +250,32 @@ class SpotlessVLA(nn.Module):
         self._formatted_prompt_cache: Dict[Tuple[str, int], str] = {}
         self.foveated_cropper = FoveatedCropper(global_width=896, crop_size=336)
 
+    @property
+    def active_mode(self) -> SpotlessMode:
+        return self.adapter_bank.active_mode
+
+    def set_mode(self, mode: SpotlessMode) -> SpotlessLatentAdapter:
+        """Zero-reload pointer swap between 'motor' and 'reason' adapters in VRAM."""
+        self.adapter = self.adapter_bank.set_mode(mode)
+        return self.adapter
+
     @classmethod
     def from_pretrained(
         cls,
         model_id: str = DEFAULT_MODEL_ID,
         adapter_path: Optional[str] = None,
         motor_head_path: Optional[str] = _AUTO_MOTOR_HEAD,
+        reason_adapter_path: Optional[str] = None,
+        tier: Optional[str] = None,
         device: str = "cuda",
         dtype: torch.dtype = torch.bfloat16,
         prefer_motor_adapter: bool = True,
     ) -> "SpotlessVLA":
         """Load 4-bit MiniCPM-V-2_6, SpotlessLatentAdapter, and trained MotorHead weights.
 
-        When ``adapter_path`` is omitted and ``prefer_motor_adapter=True``, checks
-        ``checkpoints/best_motor_adapter.pt`` first before falling back to
-        ``checkpoints/best_vlm_adapter.pt``.
+        Supports both legacy raw state_dicts (d=3584, bn=448) and v2 versioned envelopes.
+        When ``reason_adapter_path`` is provided (or resolved for the tier), attaches both
+        adapters into ``DualModeAdapterBank`` for zero-reload mode switching.
         """
         base_vlm, processor = load_minicpm_4bit(model_id=model_id, device=device)
         adapter, resolved_adapter = load_spotless_adapter(
@@ -246,30 +284,54 @@ class SpotlessVLA(nn.Module):
             dtype=dtype,
             freeze=True,
             prefer_motor_adapter=prefer_motor_adapter,
+            mode="motor",
+            tier=tier,
         )
-        print(f"[SpotlessVLA] Loaded K=4 adapter from: {resolved_adapter}")
+        print(f"[SpotlessVLA] Loaded K=4 motor adapter from: {resolved_adapter}")
 
-        resolved_mh = resolve_motor_head_path(motor_head_path)
+        reason_adapter = None
+        if reason_adapter_path is not None:
+            reason_adapter, resolved_reason = load_spotless_adapter(
+                adapter_path=reason_adapter_path,
+                device=device,
+                dtype=dtype,
+                freeze=True,
+                mode="reason",
+                tier=tier,
+            )
+            print(f"[SpotlessVLA] Loaded reason adapter from: {resolved_reason}")
+
+        resolved_mh = resolve_motor_head_path(motor_head_path, tier=tier)
 
         if resolved_mh is not None:
-            sd = torch.load(resolved_mh, map_location="cpu", weights_only=True)
+            sd, _meta = load_versioned_checkpoint(
+                resolved_mh, default_mode="motor", default_head_type="motor_head"
+            )
             inferred_bottleneck = int(sd["net.0.weight"].shape[0]) if "net.0.weight" in sd else 512
+            inferred_hidden = int(sd["net.0.weight"].shape[1]) if "net.0.weight" in sd else adapter.d
             motor_head = MotorHead(
-                hidden_size=3584, bottleneck=inferred_bottleneck, out_dim=6
+                hidden_size=inferred_hidden, bottleneck=inferred_bottleneck, out_dim=6
             ).to(device=device, dtype=dtype)
             motor_head.load_state_dict(sd, strict=True)
             motor_head = motor_head.to(device=device, dtype=dtype)
             print(
-                f"[SpotlessVLA] Loaded MotorHead (bottleneck={inferred_bottleneck}) from: {resolved_mh}"
+                f"[SpotlessVLA] Loaded MotorHead (d={inferred_hidden}, bottleneck={inferred_bottleneck}) from: {resolved_mh}"
             )
         else:
-            motor_head = MotorHead(hidden_size=3584, bottleneck=512, out_dim=6).to(
+            motor_head = MotorHead(hidden_size=adapter.d, bottleneck=512, out_dim=6).to(
                 device=device,
                 dtype=dtype,
             )
             print("[SpotlessVLA] Using freshly initialized MotorHead (no checkpoint loaded).")
 
-        model = cls(base_vlm=base_vlm, adapter=adapter, motor_head=motor_head, processor=processor)
+        model = cls(
+            base_vlm=base_vlm,
+            adapter=adapter,
+            motor_head=motor_head,
+            processor=processor,
+            reason_adapter=reason_adapter,
+            active_mode="motor",
+        )
         model.eval()
         return model
 
