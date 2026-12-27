@@ -1,0 +1,17 @@
+2026-12-27 21:57:38 CET | START | GPU free: 479 MiB (strata PID 181700 holds 7340 MiB) | Disk free: 953G
+2026-12-27 21:59:42 CET | spotless-arms Phase 1+2 code complete (6/6 CPU tests pass)
+2026-12-27 22:00:20 CET | Zelyr Phase 4 code complete (3/3 CPU tests pass)
+2026-12-27 22:02:04 CET | GPU unlocked! Starting Phase 2/3 real GPU training
+2026-12-27 22:05:25 CET | TIER 1B arms Pass 1 | Qwen3.5-0.8B bf16 | VRAM=2.54GB | S1=346.09px S2=72.79px S3=10.16px | lat S1/S12/S123=558/619/672ms
+2026-12-27 22:06:28 CET | TIER 1B latent Pass 1 | VRAM=2.54GB | cot=0.00 k0=0.00 pause=0.00 k4=0.31
+2026-12-27 22:09:39 CET | TIER 2B Pass 1 | Qwen3.5-2B bf16 | VRAM=6.02GB | arms S1/S2/S3=348.87/74.75/10.11px | latent cot/k0/pause/k4=0.06/0.31/0.00/0.38
+2026-12-27 22:10:19 CET | Added shrinking-button benchmark (3/3 tests pass, exact pixel verified)
+2026-12-27 22:17:00 CET | TIER 4B Pass 1 | Qwen3.5-4B nf4 | VRAM=5.44GB | arms S1/S2/S3=344.16/75.87/10.70px | latent cot/k0/pause/k4=0.38/0.00/0.25/0.31
+2026-12-27 22:21:36 CET | TIER 9B Qwen3.5-9B NF4 OOM at 7.34GB weights on 7.67GiB GPU -> switching Tier 7-9B fallback to MiniCPM-V-2_6 / Qwen3-8B
+2026-12-27 22:24:17 CET | Launching Round 3 FiLM PixelRefinerNet (stride-1, lossless 64x64) on Tiers 1B/2B/4B
+2026-12-27 22:27:16 CET | R3 FiLM PixelRefinerNet | 1B(1.75GB):20=69%/10=38%/5=44%/2=25% | 2B(4.31GB):20=75%/10=50%/5=44%/2=25% | 4B(3.26GB):20=75%/10=50%/5=62%(3.90px)/2=31%
+2026-12-27 22:32:02 CET | R4 DeepPixelRefinerNet | 1B(2.20GB):20=54%/10=54%/5=42%/2=42% | 2B(4.75GB):20=96%(4.77px)/10=96%(2.93px)/5=96%(96% 0px,1.44px)/2=38% | 4B(3.71GB):20=54%/10=54%/5=42%/2=38%
+2026-12-27 22:37:58 CET | R5 DeepPixelRefinerNet(lr=3e-4,soft-argmax) | 1B(2.20GB):20=96%(2.10px)/10=71%/5=38%/2=38% | 2B(4.75GB):20=96%(2.01px)/10=54%/5=46%/2=33% | 4B(3.71GB):20=100%(79% 0px,0.37px)/10=96%(75% 0px,1.43px)/5=71%(2.55px)/2=33%
+2026-12-27 22:44:24 CET | R6 adaptive-crop | 2B hit 20px=100%(96% 0px,0.18px), 2px=46%(3.62px)! Diagnosed 12/24 ceiling = dark-only train vs 50% light test_ood
+2026-12-27 22:50:23 CET | R7 THEME-INVARIANT BREAKTHROUGH | 1B:20=100%/10=96%/5=96%/2=100%(0.29px)/1=62% | 2B:20=100%(0.49px)/10=96%/5=96%/2=100%(0.27px)/1=75% | 4B:20=100%(0.52px)/10=96%/5=100%(0.54px)/2=100%(0.38px)/1=75%(0.42px)
+2026-12-27 23:04:22 CET | R2 latent fair ablations | 1B(1.70GB):cot=0.38/k0=0.00/k4=0.25 | 2B(4.23GB):cot=0.29/k0=0.33/k4=0.38 | 4B(3.20GB):cot=0.33/k0=0.42/k4=0.12

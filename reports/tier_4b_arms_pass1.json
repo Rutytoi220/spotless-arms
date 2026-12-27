@@ -1,0 +1,1697 @@
+{
+  "tier": "4b",
+  "model_id": "Qwen/Qwen3.5-4B",
+  "quant": "nf4",
+  "d_model": 2560,
+  "bottleneck": 320,
+  "motor_bottleneck": 512,
+  "train_count": 64,
+  "val_count": 16,
+  "epochs": 40,
+  "k_steps": 2,
+  "elapsed_sec": 260.98,
+  "vram": {
+    "steady_load_gb": 3.0675,
+    "peak_load_gb": 5.4366,
+    "peak_allocated_gb": 5.4366,
+    "memory_reserved_gb": 5.502,
+    "under_7_2gb_ceiling": true
+  },
+  "latency_ms_per_frame": {
+    "stage1_global": 1055.34,
+    "stage1_plus_2": 1245.68,
+    "stage1_plus_2_plus_3": 1350.17
+  },
+  "stage1": {
+    "best_epoch": 5,
+    "best_val_mean_px": 344.1628143577233,
+    "splits": {
+      "val_standard": {
+        "raw_neural": {
+          "count": 16,
+          "mean_px": 286.4078552902731,
+          "median_px": 266.00628094585676,
+          "p90_px": 419.9203089600792,
+          "p95_px": 444.6473812260369,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.0,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0,
+          "at_10px": 0.0,
+          "at_20px": 0.0,
+          "at_35px": 0.0,
+          "at_50px": 0.0,
+          "failure_taxonomy_top_worst": {
+            "distractor_confusion": 16
+          },
+          "top_worst": [
+            {
+              "id": "val_standard_2",
+              "split": "val_standard",
+              "category": "input_field",
+              "err_px": 506.008,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_8",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 424.194,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_9",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 415.647,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_0",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 367.033,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_15",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 332.469,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_1",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 320.873,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_6",
+              "split": "val_standard",
+              "category": "context_menu_row",
+              "err_px": 303.446,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_11",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 289.877,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_10",
+              "split": "val_standard",
+              "category": "input_field",
+              "err_px": 242.135,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_3",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 235.831,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_13",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 234.093,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_12",
+              "split": "val_standard",
+              "category": "input_field",
+              "err_px": 212.207,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_7",
+              "split": "val_standard",
+              "category": "button",
+              "err_px": 197.966,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_4",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 191.155,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_14",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 190.431,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_5",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 119.161,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 16,
+          "mean_px": 286.50673986257925,
+          "median_px": 265.8288186250294,
+          "p90_px": 419.9203089600792,
+          "p95_px": 444.4955404411998,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.0,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0,
+          "at_10px": 0.0,
+          "at_20px": 0.0,
+          "at_35px": 0.0,
+          "at_50px": 0.0
+        }
+      },
+      "val_tiny_dense": {
+        "raw_neural": {
+          "count": 16,
+          "mean_px": 401.9177734251735,
+          "median_px": 350.47396996330633,
+          "p90_px": 521.6495194575095,
+          "p95_px": 549.46867415651,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.0,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0,
+          "at_10px": 0.0,
+          "at_20px": 0.0,
+          "at_35px": 0.0,
+          "at_50px": 0.0,
+          "failure_taxonomy_top_worst": {
+            "distractor_confusion": 16
+          },
+          "top_worst": [
+            {
+              "id": "val_tiny_dense_5",
+              "split": "val_tiny_dense",
+              "category": "window_min_btn",
+              "err_px": 605.432,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_2",
+              "split": "val_tiny_dense",
+              "category": "tray_icon",
+              "err_px": 530.814,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_13",
+              "split": "val_tiny_dense",
+              "category": "tray_icon",
+              "err_px": 512.485,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_11",
+              "split": "val_tiny_dense",
+              "category": "tray_icon",
+              "err_px": 503.905,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_4",
+              "split": "val_tiny_dense",
+              "category": "tab_close_x",
+              "err_px": 483.509,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_1",
+              "split": "val_tiny_dense",
+              "category": "window_max_btn",
+              "err_px": 481.076,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_14",
+              "split": "val_tiny_dense",
+              "category": "thin_scrollbar_thumb",
+              "err_px": 480.428,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_0",
+              "split": "val_tiny_dense",
+              "category": "terminal_cell",
+              "err_px": 350.898,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_8",
+              "split": "val_tiny_dense",
+              "category": "window_max_btn",
+              "err_px": 350.05,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_12",
+              "split": "val_tiny_dense",
+              "category": "terminal_cell",
+              "err_px": 349.603,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_6",
+              "split": "val_tiny_dense",
+              "category": "window_min_btn",
+              "err_px": 331.998,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_9",
+              "split": "val_tiny_dense",
+              "category": "window_max_btn",
+              "err_px": 307.115,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_7",
+              "split": "val_tiny_dense",
+              "category": "terminal_cell",
+              "err_px": 301.719,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_10",
+              "split": "val_tiny_dense",
+              "category": "window_min_btn",
+              "err_px": 301.502,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_15",
+              "split": "val_tiny_dense",
+              "category": "window_max_btn",
+              "err_px": 284.868,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_3",
+              "split": "val_tiny_dense",
+              "category": "thin_scrollbar_thumb",
+              "err_px": 255.283,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 16,
+          "mean_px": 401.9667147641767,
+          "median_px": 350.47396996330633,
+          "p90_px": 518.443482682303,
+          "p95_px": 549.46867415651,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.0,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0,
+          "at_10px": 0.0,
+          "at_20px": 0.0,
+          "at_35px": 0.0,
+          "at_50px": 0.0
+        }
+      },
+      "val_ood_theme": {
+        "raw_neural": {
+          "count": 16,
+          "mean_px": 410.46352787813566,
+          "median_px": 374.5899615836346,
+          "p90_px": 688.5328319973875,
+          "p95_px": 703.0021538768144,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.0,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0,
+          "at_10px": 0.0,
+          "at_20px": 0.0,
+          "at_35px": 0.0,
+          "at_50px": 0.0,
+          "failure_taxonomy_top_worst": {
+            "distractor_confusion": 16
+          },
+          "top_worst": [
+            {
+              "id": "val_ood_theme_13",
+              "split": "val_ood_theme",
+              "category": "checkbox",
+              "err_px": 739.605,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_15",
+              "split": "val_ood_theme",
+              "category": "window_close_x",
+              "err_px": 690.801,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_14",
+              "split": "val_ood_theme",
+              "category": "checkbox",
+              "err_px": 686.264,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_8",
+              "split": "val_ood_theme",
+              "category": "tab_close_x",
+              "err_px": 547.998,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_4",
+              "split": "val_ood_theme",
+              "category": "context_menu_row",
+              "err_px": 429.581,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_11",
+              "split": "val_ood_theme",
+              "category": "window_close_x",
+              "err_px": 397.795,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_7",
+              "split": "val_ood_theme",
+              "category": "button",
+              "err_px": 393.734,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_9",
+              "split": "val_ood_theme",
+              "category": "window_max_btn",
+              "err_px": 386.467,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_12",
+              "split": "val_ood_theme",
+              "category": "window_min_btn",
+              "err_px": 362.713,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_10",
+              "split": "val_ood_theme",
+              "category": "sidebar_item",
+              "err_px": 354.759,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_3",
+              "split": "val_ood_theme",
+              "category": "thin_scrollbar_thumb",
+              "err_px": 345.599,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_2",
+              "split": "val_ood_theme",
+              "category": "sidebar_item",
+              "err_px": 331.696,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_6",
+              "split": "val_ood_theme",
+              "category": "window_close_x",
+              "err_px": 282.693,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_5",
+              "split": "val_ood_theme",
+              "category": "tab_close_x",
+              "err_px": 258.726,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_1",
+              "split": "val_ood_theme",
+              "category": "checkbox",
+              "err_px": 248.287,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_0",
+              "split": "val_ood_theme",
+              "category": "checkbox",
+              "err_px": 110.698,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 16,
+          "mean_px": 410.2300806329423,
+          "median_px": 374.5899615836346,
+          "p90_px": 688.6643272470483,
+          "p95_px": 703.1993967513057,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.0,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0,
+          "at_10px": 0.0,
+          "at_20px": 0.0,
+          "at_35px": 0.0,
+          "at_50px": 0.0
+        }
+      }
+    }
+  },
+  "stage2_native_448": {
+    "best_epoch": 30,
+    "best_val_mean_px": 75.87118889376978,
+    "splits": {
+      "val_standard": {
+        "raw_neural": {
+          "count": 16,
+          "mean_px": 51.63039551428911,
+          "median_px": 42.019188201003466,
+          "p90_px": 114.88722602357768,
+          "p95_px": 123.2384289818979,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.3125,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0625,
+          "at_10px": 0.0625,
+          "at_20px": 0.125,
+          "at_35px": 0.375,
+          "at_50px": 0.625,
+          "failure_taxonomy_top_worst": {
+            "edge_clamp": 3,
+            "distractor_confusion": 5,
+            "stage2_residual": 8
+          },
+          "top_worst": [
+            {
+              "id": "val_standard_9",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 126.993,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_standard_8",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 121.987,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_standard_4",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 107.787,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_13",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 69.76,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_12",
+              "split": "val_standard",
+              "category": "input_field",
+              "err_px": 54.949,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_15",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 54.905,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_7",
+              "split": "val_standard",
+              "category": "button",
+              "err_px": 46.712,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_6",
+              "split": "val_standard",
+              "category": "context_menu_row",
+              "err_px": 45.671,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_standard_1",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 38.368,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_11",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 36.976,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_2",
+              "split": "val_standard",
+              "category": "input_field",
+              "err_px": 30.917,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_5",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 28.723,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_0",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 23.829,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_14",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 22.179,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_3",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 12.712,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_10",
+              "split": "val_standard",
+              "category": "input_field",
+              "err_px": 3.621,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": true
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 16,
+          "mean_px": 51.153835866908516,
+          "median_px": 41.323115163421065,
+          "p90_px": 114.88722602357768,
+          "p95_px": 123.2384289818979,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.3125,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0625,
+          "at_10px": 0.0625,
+          "at_20px": 0.125,
+          "at_35px": 0.375,
+          "at_50px": 0.625
+        }
+      },
+      "val_tiny_dense": {
+        "raw_neural": {
+          "count": 16,
+          "mean_px": 100.11198227325046,
+          "median_px": 104.07868529500914,
+          "p90_px": 155.87101262510274,
+          "p95_px": 177.36845518967843,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.0,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0,
+          "at_10px": 0.0,
+          "at_20px": 0.0625,
+          "at_35px": 0.125,
+          "at_50px": 0.1875,
+          "failure_taxonomy_top_worst": {
+            "edge_clamp": 14,
+            "distractor_confusion": 2
+          },
+          "top_worst": [
+            {
+              "id": "val_tiny_dense_14",
+              "split": "val_tiny_dense",
+              "category": "thin_scrollbar_thumb",
+              "err_px": 191.427,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_5",
+              "split": "val_tiny_dense",
+              "category": "window_min_btn",
+              "err_px": 172.682,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_13",
+              "split": "val_tiny_dense",
+              "category": "tray_icon",
+              "err_px": 139.06,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_11",
+              "split": "val_tiny_dense",
+              "category": "tray_icon",
+              "err_px": 123.585,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_15",
+              "split": "val_tiny_dense",
+              "category": "window_max_btn",
+              "err_px": 123.082,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_4",
+              "split": "val_tiny_dense",
+              "category": "tab_close_x",
+              "err_px": 122.249,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_12",
+              "split": "val_tiny_dense",
+              "category": "terminal_cell",
+              "err_px": 111.816,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_7",
+              "split": "val_tiny_dense",
+              "category": "terminal_cell",
+              "err_px": 109.657,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_10",
+              "split": "val_tiny_dense",
+              "category": "window_min_btn",
+              "err_px": 98.5,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_6",
+              "split": "val_tiny_dense",
+              "category": "window_min_btn",
+              "err_px": 94.619,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_0",
+              "split": "val_tiny_dense",
+              "category": "terminal_cell",
+              "err_px": 94.448,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_3",
+              "split": "val_tiny_dense",
+              "category": "thin_scrollbar_thumb",
+              "err_px": 69.566,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_8",
+              "split": "val_tiny_dense",
+              "category": "window_max_btn",
+              "err_px": 55.936,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_2",
+              "split": "val_tiny_dense",
+              "category": "tray_icon",
+              "err_px": 43.218,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_9",
+              "split": "val_tiny_dense",
+              "category": "window_max_btn",
+              "err_px": 32.84,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_1",
+              "split": "val_tiny_dense",
+              "category": "window_max_btn",
+              "err_px": 19.108,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 16,
+          "mean_px": 100.41436548539018,
+          "median_px": 104.07868529500914,
+          "p90_px": 155.87101262510274,
+          "p95_px": 177.36845518967843,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.0,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0,
+          "at_10px": 0.0,
+          "at_20px": 0.0625,
+          "at_35px": 0.125,
+          "at_50px": 0.1875
+        }
+      },
+      "val_ood_theme": {
+        "raw_neural": {
+          "count": 16,
+          "mean_px": 79.90182099866173,
+          "median_px": 70.17662234519688,
+          "p90_px": 150.77971424556392,
+          "p95_px": 161.01308223738295,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.0625,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0,
+          "at_10px": 0.0625,
+          "at_20px": 0.125,
+          "at_35px": 0.25,
+          "at_50px": 0.375,
+          "failure_taxonomy_top_worst": {
+            "edge_clamp": 10,
+            "distractor_confusion": 3,
+            "stage2_residual": 3
+          },
+          "top_worst": [
+            {
+              "id": "val_ood_theme_15",
+              "split": "val_ood_theme",
+              "category": "window_close_x",
+              "err_px": 182.586,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_ood_theme_7",
+              "split": "val_ood_theme",
+              "category": "button",
+              "err_px": 153.822,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_ood_theme_11",
+              "split": "val_ood_theme",
+              "category": "window_close_x",
+              "err_px": 147.737,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_ood_theme_14",
+              "split": "val_ood_theme",
+              "category": "checkbox",
+              "err_px": 131.115,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_ood_theme_13",
+              "split": "val_ood_theme",
+              "category": "checkbox",
+              "err_px": 105.772,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_ood_theme_8",
+              "split": "val_ood_theme",
+              "category": "tab_close_x",
+              "err_px": 103.51,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_ood_theme_4",
+              "split": "val_ood_theme",
+              "category": "context_menu_row",
+              "err_px": 101.534,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_ood_theme_0",
+              "split": "val_ood_theme",
+              "category": "checkbox",
+              "err_px": 74.744,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_12",
+              "split": "val_ood_theme",
+              "category": "window_min_btn",
+              "err_px": 65.609,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_ood_theme_3",
+              "split": "val_ood_theme",
+              "category": "thin_scrollbar_thumb",
+              "err_px": 57.67,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_2",
+              "split": "val_ood_theme",
+              "category": "sidebar_item",
+              "err_px": 43.124,
+              "stage1_err_px": 0.0,
+              "bucket": "distractor_confusion",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_6",
+              "split": "val_ood_theme",
+              "category": "window_close_x",
+              "err_px": 42.895,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_ood_theme_5",
+              "split": "val_ood_theme",
+              "category": "tab_close_x",
+              "err_px": 21.729,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_10",
+              "split": "val_ood_theme",
+              "category": "sidebar_item",
+              "err_px": 21.41,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_ood_theme_9",
+              "split": "val_ood_theme",
+              "category": "window_max_btn",
+              "err_px": 17.184,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_1",
+              "split": "val_ood_theme",
+              "category": "checkbox",
+              "err_px": 7.986,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 16,
+          "mean_px": 79.1009273085911,
+          "median_px": 70.17662234519688,
+          "p90_px": 150.77971424556392,
+          "p95_px": 161.01308223738295,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.0625,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0,
+          "at_10px": 0.0625,
+          "at_20px": 0.1875,
+          "at_35px": 0.25,
+          "at_50px": 0.375
+        }
+      }
+    }
+  },
+  "stage3_micro_128_2x": {
+    "best_epoch": 1,
+    "best_val_mean_px": 10.7030912756145,
+    "splits": {
+      "val_standard": {
+        "raw_neural": {
+          "count": 16,
+          "mean_px": 9.763501810485161,
+          "median_px": 8.787203732171557,
+          "p90_px": 15.257937476669525,
+          "p95_px": 16.94779574240131,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 1.0,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.125,
+          "at_10px": 0.6875,
+          "at_20px": 0.9375,
+          "at_35px": 1.0,
+          "at_50px": 1.0,
+          "failure_taxonomy_top_worst": {
+            "stage2_residual": 16
+          },
+          "top_worst": [
+            {
+              "id": "val_standard_10",
+              "split": "val_standard",
+              "category": "input_field",
+              "err_px": 20.58,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_11",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 15.737,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_8",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 14.779,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_1",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 14.218,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_5",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 10.337,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_6",
+              "split": "val_standard",
+              "category": "context_menu_row",
+              "err_px": 9.997,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_15",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 9.769,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_12",
+              "split": "val_standard",
+              "category": "input_field",
+              "err_px": 8.877,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_13",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 8.697,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_9",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 8.152,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_0",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 8.086,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_2",
+              "split": "val_standard",
+              "category": "input_field",
+              "err_px": 8.03,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_7",
+              "split": "val_standard",
+              "category": "button",
+              "err_px": 6.683,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_4",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 5.194,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_3",
+              "split": "val_standard",
+              "category": "sidebar_item",
+              "err_px": 4.277,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_standard_14",
+              "split": "val_standard",
+              "category": "checkbox",
+              "err_px": 2.802,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 16,
+          "mean_px": 9.809837872162538,
+          "median_px": 8.119373168039944,
+          "p90_px": 18.269311271533777,
+          "p95_px": 21.71489412123852,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 1.0,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.1875,
+          "at_10px": 0.6875,
+          "at_20px": 0.875,
+          "at_35px": 1.0,
+          "at_50px": 1.0
+        }
+      },
+      "val_tiny_dense": {
+        "raw_neural": {
+          "count": 16,
+          "mean_px": 11.642680740743838,
+          "median_px": 9.194819496514796,
+          "p90_px": 18.250061004008472,
+          "p95_px": 23.976153873343332,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.375,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.0625,
+          "at_10px": 0.5625,
+          "at_20px": 0.875,
+          "at_35px": 1.0,
+          "at_50px": 1.0,
+          "failure_taxonomy_top_worst": {
+            "edge_clamp": 1,
+            "stage2_residual": 15
+          },
+          "top_worst": [
+            {
+              "id": "val_tiny_dense_14",
+              "split": "val_tiny_dense",
+              "category": "thin_scrollbar_thumb",
+              "err_px": 34.263,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_tiny_dense_10",
+              "split": "val_tiny_dense",
+              "category": "window_min_btn",
+              "err_px": 20.547,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_11",
+              "split": "val_tiny_dense",
+              "category": "tray_icon",
+              "err_px": 15.953,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_8",
+              "split": "val_tiny_dense",
+              "category": "window_max_btn",
+              "err_px": 14.987,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_1",
+              "split": "val_tiny_dense",
+              "category": "window_max_btn",
+              "err_px": 13.789,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_15",
+              "split": "val_tiny_dense",
+              "category": "window_max_btn",
+              "err_px": 10.252,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_5",
+              "split": "val_tiny_dense",
+              "category": "window_min_btn",
+              "err_px": 10.037,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_6",
+              "split": "val_tiny_dense",
+              "category": "window_min_btn",
+              "err_px": 9.771,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_9",
+              "split": "val_tiny_dense",
+              "category": "window_max_btn",
+              "err_px": 8.619,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_13",
+              "split": "val_tiny_dense",
+              "category": "tray_icon",
+              "err_px": 8.524,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_12",
+              "split": "val_tiny_dense",
+              "category": "terminal_cell",
+              "err_px": 8.498,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_0",
+              "split": "val_tiny_dense",
+              "category": "terminal_cell",
+              "err_px": 7.878,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_2",
+              "split": "val_tiny_dense",
+              "category": "tray_icon",
+              "err_px": 7.568,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_7",
+              "split": "val_tiny_dense",
+              "category": "terminal_cell",
+              "err_px": 6.087,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_4",
+              "split": "val_tiny_dense",
+              "category": "tab_close_x",
+              "err_px": 5.093,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_tiny_dense_3",
+              "split": "val_tiny_dense",
+              "category": "thin_scrollbar_thumb",
+              "err_px": 4.418,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 16,
+          "mean_px": 9.480260264851616,
+          "median_px": 7.808972093145552,
+          "p90_px": 17.767393457057892,
+          "p95_px": 23.976153873343332,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.375,
+          "at_1px": 0.0,
+          "at_2px": 0.125,
+          "at_5px": 0.375,
+          "at_10px": 0.6875,
+          "at_20px": 0.875,
+          "at_35px": 1.0,
+          "at_50px": 1.0
+        }
+      },
+      "val_ood_theme": {
+        "raw_neural": {
+          "count": 16,
+          "mean_px": 9.968919510499909,
+          "median_px": 8.29992888170932,
+          "p90_px": 18.139752746900246,
+          "p95_px": 22.070744236174082,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.75,
+          "at_1px": 0.0,
+          "at_2px": 0.0,
+          "at_5px": 0.25,
+          "at_10px": 0.6875,
+          "at_20px": 0.875,
+          "at_35px": 1.0,
+          "at_50px": 1.0,
+          "failure_taxonomy_top_worst": {
+            "edge_clamp": 1,
+            "stage2_residual": 15
+          },
+          "top_worst": [
+            {
+              "id": "val_ood_theme_11",
+              "split": "val_ood_theme",
+              "category": "window_close_x",
+              "err_px": 26.169,
+              "stage1_err_px": 0.0,
+              "bucket": "edge_clamp",
+              "edge_clamped": true
+            },
+            {
+              "id": "val_ood_theme_10",
+              "split": "val_ood_theme",
+              "category": "sidebar_item",
+              "err_px": 20.705,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_8",
+              "split": "val_ood_theme",
+              "category": "tab_close_x",
+              "err_px": 15.575,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_1",
+              "split": "val_ood_theme",
+              "category": "checkbox",
+              "err_px": 13.513,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_6",
+              "split": "val_ood_theme",
+              "category": "window_close_x",
+              "err_px": 10.383,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_5",
+              "split": "val_ood_theme",
+              "category": "tab_close_x",
+              "err_px": 9.714,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_12",
+              "split": "val_ood_theme",
+              "category": "window_min_btn",
+              "err_px": 8.942,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_0",
+              "split": "val_ood_theme",
+              "category": "checkbox",
+              "err_px": 8.336,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_9",
+              "split": "val_ood_theme",
+              "category": "window_max_btn",
+              "err_px": 8.264,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_13",
+              "split": "val_ood_theme",
+              "category": "checkbox",
+              "err_px": 8.231,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_2",
+              "split": "val_ood_theme",
+              "category": "sidebar_item",
+              "err_px": 7.962,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_7",
+              "split": "val_ood_theme",
+              "category": "button",
+              "err_px": 6.172,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_4",
+              "split": "val_ood_theme",
+              "category": "context_menu_row",
+              "err_px": 4.898,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_3",
+              "split": "val_ood_theme",
+              "category": "thin_scrollbar_thumb",
+              "err_px": 4.809,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_14",
+              "split": "val_ood_theme",
+              "category": "checkbox",
+              "err_px": 3.456,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "val_ood_theme_15",
+              "split": "val_ood_theme",
+              "category": "window_close_x",
+              "err_px": 2.375,
+              "stage1_err_px": 0.0,
+              "bucket": "stage2_residual",
+              "edge_clamped": true
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 16,
+          "mean_px": 8.609636931046387,
+          "median_px": 6.373414600163653,
+          "p90_px": 18.528189155639705,
+          "p95_px": 22.070744236174082,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.75,
+          "at_1px": 0.0625,
+          "at_2px": 0.1875,
+          "at_5px": 0.3125,
+          "at_10px": 0.75,
+          "at_20px": 0.875,
+          "at_35px": 1.0,
+          "at_50px": 1.0
+        }
+      }
+    }
+  }
+}
