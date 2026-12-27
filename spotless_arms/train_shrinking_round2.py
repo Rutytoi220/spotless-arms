@@ -116,7 +116,7 @@ def main() -> None:
     torch.cuda.reset_peak_memory_stats()
 
     model, processor, d_model = load_unified_vlm(spec.primary_model_id, quant=quant, device="cuda:0")
-    embed_norm = float(_get_embed_tokens(model).weight.data.float().norm(p=2, dim=-1).mean().item())
+    embed_norm = float(_get_embed_tokens(model).weight.data.norm(p=2, dim=-1).float().mean().item())
 
     rng = random.Random(2026)
     levels = (20, 10, 5, 2)
