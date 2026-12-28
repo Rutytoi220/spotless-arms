@@ -1,0 +1,86 @@
+{
+  "20px": {
+    "button_size_px": 20,
+    "full_duplex": {
+      "duration_sec": 3.006,
+      "spinal_ticks": 199,
+      "spinal_hz": 66.21,
+      "spinal_p50_ms": 14.6144,
+      "spinal_p95_ms": 16.7535,
+      "cortex_runs": 34,
+      "cortex_hz": 11.31,
+      "cortex_p50_ms": 40.128,
+      "mean_lag_px": 10.84,
+      "p95_lag_px": 6.78,
+      "lock_retention_pct": 96.5
+    },
+    "serial_blink_baseline": {
+      "hz": 3.66,
+      "tick_ms": 273.0,
+      "expected_move_lag_px": 36.35
+    }
+  },
+  "10px": {
+    "button_size_px": 10,
+    "full_duplex": {
+      "duration_sec": 3.01,
+      "spinal_ticks": 264,
+      "spinal_hz": 87.69,
+      "spinal_p50_ms": 1.2643,
+      "spinal_p95_ms": 6.3136,
+      "cortex_runs": 33,
+      "cortex_hz": 10.96,
+      "cortex_p50_ms": 40.123,
+      "mean_lag_px": 6.41,
+      "p95_lag_px": 3.75,
+      "lock_retention_pct": 97.7
+    },
+    "serial_blink_baseline": {
+      "hz": 3.66,
+      "tick_ms": 273.0,
+      "expected_move_lag_px": 36.35
+    }
+  },
+  "5px": {
+    "button_size_px": 5,
+    "full_duplex": {
+      "duration_sec": 3.05,
+      "spinal_ticks": 264,
+      "spinal_hz": 86.56,
+      "spinal_p50_ms": 0.6375,
+      "spinal_p95_ms": 5.5985,
+      "cortex_runs": 34,
+      "cortex_hz": 11.15,
+      "cortex_p50_ms": 40.113,
+      "mean_lag_px": 6.4,
+      "p95_lag_px": 3.59,
+      "lock_retention_pct": 97.3
+    },
+    "serial_blink_baseline": {
+      "hz": 3.66,
+      "tick_ms": 273.0,
+      "expected_move_lag_px": 36.35
+    }
+  },
+  "2px": {
+    "button_size_px": 2,
+    "full_duplex": {
+      "duration_sec": 3.005,
+      "spinal_ticks": 264,
+      "spinal_hz": 87.87,
+      "spinal_p50_ms": 0.341,
+      "spinal_p95_ms": 6.0529,
+      "cortex_runs": 3,
+      "cortex_hz": 1.0,
+      "cortex_p50_ms": 40.106,
+      "mean_lag_px": 6.74,
+      "p95_lag_px": 3.54,
+      "lock_retention_pct": 97.3
+    },
+    "serial_blink_baseline": {
+      "hz": 3.66,
+      "tick_ms": 273.0,
+      "expected_move_lag_px": 36.35
+    }
+  }
+}

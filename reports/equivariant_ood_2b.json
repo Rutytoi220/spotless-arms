@@ -1,0 +1,41 @@
+{
+  "tier": "2b",
+  "arch": "EquivariantDualBranchGrounder (NO CoordConv, max+avg gated, cross-attn dot-product)",
+  "peak_vram_gb": 4.1444,
+  "val_seen_arch": {
+    "n": 120,
+    "bbox_hit_rate": 0.2667,
+    "bbox_hit_ci95": [
+      0.1957,
+      0.3521
+    ],
+    "exact_0px_rate": 0.0167,
+    "mean_px": 79.99,
+    "median_px": 60.13,
+    "p95_px": 274.01
+  },
+  "val_seen_shifted_48_32": {
+    "n": 120,
+    "bbox_hit_rate": 0.1833,
+    "bbox_hit_ci95": [
+      0.1243,
+      0.262
+    ],
+    "exact_0px_rate": 0.0167,
+    "mean_px": 116.25,
+    "median_px": 90.02,
+    "p95_px": 411.46
+  },
+  "test_unseen_arch": {
+    "n": 120,
+    "bbox_hit_rate": 0.0917,
+    "bbox_hit_ci95": [
+      0.052,
+      0.1567
+    ],
+    "exact_0px_rate": 0.0,
+    "mean_px": 179.38,
+    "median_px": 146.6,
+    "p95_px": 464.41
+  }
+}

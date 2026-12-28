@@ -31,3 +31,5 @@ logs/
 reports/*failures/
 checkpoints/
 *.pt
+spotless_arms/capture/wlr_screencopy_daemon
+*.o

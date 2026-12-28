@@ -1,0 +1,11 @@
+{
+  "device": "cuda:0",
+  "eager_p50_ms": 0.5537,
+  "eager_p95_ms": 1.152,
+  "torch_compile_ok": true,
+  "compile_p50_ms": 0.5574,
+  "compile_p95_ms": 0.8283,
+  "soak_200_ticks_vram_start_mb": 1.4,
+  "soak_200_ticks_vram_end_mb": 1.4,
+  "soak_vram_drift_mb": 0.0
+}

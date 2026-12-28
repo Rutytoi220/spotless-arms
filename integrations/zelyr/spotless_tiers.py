@@ -161,3 +161,28 @@ def run_shrinking_button_via_zelyr(
         samples_per_level=samples_per_level,
         base_seed=base_seed,
     )
+
+
+def create_full_duplex_stack(
+    shm_path: str = "/dev/shm/spotless_eyes_ring",
+    spinal_hz: float = 90.0,
+    cortex_fn: Optional[Callable[[Any, Any], Any]] = None,
+    live_uinput: bool = False,
+) -> Dict[str, Any]:
+    """Instantiate the decoupled continuous streaming eyes + full-duplex async runner.
+
+    Leaves Zelyr completely untouched; defaults to dry-run (live_uinput=False).
+    """
+    from spotless_arms.capture.streaming_eyes import StreamingEyes
+    from spotless_arms.full_duplex import AgentState, FullDuplexRunner
+
+    eyes = StreamingEyes(shm_path=shm_path).start(auto_grim_fallback=True)
+    state = AgentState()
+    runner = FullDuplexRunner(
+        eyes=eyes,
+        state=state,
+        cortex_fn=cortex_fn,
+        spinal_hz=spinal_hz,
+        live_uinput=live_uinput,
+    )
+    return {"eyes": eyes, "state": state, "runner": runner}

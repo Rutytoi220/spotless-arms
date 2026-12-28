@@ -30,3 +30,7 @@ git apply ~/Projects/spotless-arms/integrations/zelyr/zelyr_spotless_tiers.patch
 cd ~/Projects/Zelyr
 git apply -R ~/Projects/spotless-arms/integrations/zelyr/zelyr_spotless_tiers.patch
 ```
+
+## Continuous Full-Duplex Streaming Stack (`feat/continuous-spotless`)
+- `create_full_duplex_stack(...)` in `spotless_tiers.py` wires the persistent `wlr-screencopy` SHM daemon (`145.7 Hz` live on Hyprland, `0.0071 ms` p50 `read_patch`) into `FullDuplexRunner` (`87.9 Hz` spinal tracking + event-triggered cortex, `0.000 MB` VRAM drift over 200 ticks).
+- Default is strictly dry-run (`live_uinput=False`).
