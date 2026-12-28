@@ -1,0 +1,42 @@
+2026-12-27 21:57:38 CET | START | GPU free: 479 MiB (strata PID 181700 holds 7340 MiB) | Disk free: 953G
+2026-12-27 21:59:42 CET | spotless-arms Phase 1+2 code complete (6/6 CPU tests pass)
+2026-12-27 22:00:20 CET | Zelyr Phase 4 code complete (3/3 CPU tests pass)
+2026-12-27 22:02:04 CET | GPU unlocked! Starting Phase 2/3 real GPU training
+2026-12-27 22:05:25 CET | TIER 1B arms Pass 1 | Qwen3.5-0.8B bf16 | VRAM=2.54GB | S1=346.09px S2=72.79px S3=10.16px | lat S1/S12/S123=558/619/672ms
+2026-12-27 22:06:28 CET | TIER 1B latent Pass 1 | VRAM=2.54GB | cot=0.00 k0=0.00 pause=0.00 k4=0.31
+2026-12-27 22:09:39 CET | TIER 2B Pass 1 | Qwen3.5-2B bf16 | VRAM=6.02GB | arms S1/S2/S3=348.87/74.75/10.11px | latent cot/k0/pause/k4=0.06/0.31/0.00/0.38
+2026-12-27 22:10:19 CET | Added shrinking-button benchmark (3/3 tests pass, exact pixel verified)
+2026-12-27 22:17:00 CET | TIER 4B Pass 1 | Qwen3.5-4B nf4 | VRAM=5.44GB | arms S1/S2/S3=344.16/75.87/10.70px | latent cot/k0/pause/k4=0.38/0.00/0.25/0.31
+2026-12-27 22:21:36 CET | TIER 9B Qwen3.5-9B NF4 OOM at 7.34GB weights on 7.67GiB GPU -> switching Tier 7-9B fallback to MiniCPM-V-2_6 / Qwen3-8B
+2026-12-27 22:24:17 CET | Launching Round 3 FiLM PixelRefinerNet (stride-1, lossless 64x64) on Tiers 1B/2B/4B
+2026-12-27 22:27:16 CET | R3 FiLM PixelRefinerNet | 1B(1.75GB):20=69%/10=38%/5=44%/2=25% | 2B(4.31GB):20=75%/10=50%/5=44%/2=25% | 4B(3.26GB):20=75%/10=50%/5=62%(3.90px)/2=31%
+2026-12-27 22:32:02 CET | R4 DeepPixelRefinerNet | 1B(2.20GB):20=54%/10=54%/5=42%/2=42% | 2B(4.75GB):20=96%(4.77px)/10=96%(2.93px)/5=96%(96% 0px,1.44px)/2=38% | 4B(3.71GB):20=54%/10=54%/5=42%/2=38%
+2026-12-27 22:37:58 CET | R5 DeepPixelRefinerNet(lr=3e-4,soft-argmax) | 1B(2.20GB):20=96%(2.10px)/10=71%/5=38%/2=38% | 2B(4.75GB):20=96%(2.01px)/10=54%/5=46%/2=33% | 4B(3.71GB):20=100%(79% 0px,0.37px)/10=96%(75% 0px,1.43px)/5=71%(2.55px)/2=33%
+2026-12-27 22:44:24 CET | R6 adaptive-crop | 2B hit 20px=100%(96% 0px,0.18px), 2px=46%(3.62px)! Diagnosed 12/24 ceiling = dark-only train vs 50% light test_ood
+2026-12-27 22:50:23 CET | R7 THEME-INVARIANT BREAKTHROUGH | 1B:20=100%/10=96%/5=96%/2=100%(0.29px)/1=62% | 2B:20=100%(0.49px)/10=96%/5=96%/2=100%(0.27px)/1=75% | 4B:20=100%(0.52px)/10=96%/5=100%(0.54px)/2=100%(0.38px)/1=75%(0.42px)
+2026-12-27 23:04:22 CET | R2 latent fair ablations | 1B(1.70GB):cot=0.38/k0=0.00/k4=0.25 | 2B(4.23GB):cot=0.29/k0=0.33/k4=0.38 | 4B(3.20GB):cot=0.33/k0=0.42/k4=0.12
+2026-12-28 02:23:06 CET | RESUME OVERNIGHT SESSION | Rem ~257m to 06:40 CET | Fixing 5 gaps honestly
+2026-12-28 02:23:54 CET | Completed Tier 1B realistic desktop norm ablation (n=120, zero oracle)
+2026-12-28 02:25:02 CET | Completed Tier 1B realistic desktop norm ablation (n=120, zero oracle)
+2026-12-28 02:26:00 CET | Decoupled Zelyr integration -> integrations/zelyr/, closed Zelyr#6, Zelyr back on main
+2026-12-28 02:27:58 CET | Completed Tier 1B realistic desktop norm ablation (n=120, zero oracle)
+2026-12-28 02:28:03 CET | R1 realistic desktop norm ablation (1B, n=120 E2E) | raw=103.8/97.3px | med=78.9/92.6px | lc6=115.3/135.2px
+2026-12-28 02:29:56 CET | Completed Latent v2 KV recurrence + fixed pause_k4 (1B/2B/4B, n=120)
+2026-12-28 03:00:22 CET | Rem ~220m | Latent v2 (n=100, fixed pause_k4): 1B cot=34/k0=0/pause=30/k1=30/k4=28 | 2B cot=18/k0=33/pause=30/k4=34 | 4B running...
+2026-12-28 03:09:16 CET | Completed Latent v2 KV recurrence + fixed pause_k4 (1B/2B/4B, n=120)
+2026-12-28 03:09:21 CET | Rem ~210m | Latent v2 4B done (k0=37/pause=31/k1=34/k4=2) | Launching CoordConvUNetFiLM (1B/2B/4B) + MiniCPM-V-2_6 (9B fallback)
+2026-12-28 03:17:47 CET | Completed CoordConvUNetFiLM (1B/2B/4B) + MiniCPM-V-2_6 (9B fallback)
+2026-12-28 03:17:56 CET | Rem ~202m | UNET R1 1B plunged 132.8->31.6px (23.3% seen hit, zero oracle)! 2B/4B LR blew up -> dropping LR to 2e-4 & running 80ep + MiniCPM-V-2_6
+2026-12-28 03:48:14 CET | Rem ~172m | UNET R2 (n=120, ZERO oracle, non-flat Cairo): 1B=69.2%(14.1px) -> 2B=75.8%(8.2px) -> 4B=85.8%(5.8px) -> 9B MiniCPM EP50=82.5%(6.6px, still climbing) | UNSEEN arch=1.7-5.8%
+2026-12-28 03:51:06 CET | Completed UNET R2 (1B/2B/4B + MiniCPM-V-2_6 9B fallback)
+2026-12-28 03:51:10 CET | Rem ~168m | MiniCPM-V-2_6 9B DONE (82.5%, 6.6px, 6.50GB)! Launching TRUE E2E Shrinking-Button Ladder (n=100/lv, zero oracle)
+2026-12-28 04:02:49 CET | Completed TRUE E2E Shrinking-Button Ladder (1B/2B/4B, n=100/level)
+2026-12-28 04:02:57 CET | Rem ~157m | HONEST E2E AUDIT (zero oracle, 200x130 bilinear): S1_miss=90-100%, E2E=0-10% (proves bilinear 4x downscale erases 2-5px targets!)
+2026-12-28 04:24:24 CET | Completed Tier 7-9B latent fallback (Qwen3-8B NF4, n=100)
+2026-12-28 04:24:30 CET | Rem ~135m | Qwen3-8B 9B latent DONE (vram=6.11GB, k0=34/pause=30/k1=10/k4=0) | Launching E2E Shrinking v2 (max-salience Stage 1, 1B/2B/4B, n=100/lv)
+2026-12-28 04:35:28 CET | Completed E2E Shrinking v2 (1B/2B/4B, n=100/lv)
+2026-12-28 04:35:47 CET | Rem ~124m | E2E-V2 max-salience proof: 1B 2px hit 2%->23%(22% 0px, 23/24 inside crop!), 4B 2px 0%->21%(21/21=100% when S1 lands in crop!) | Launching E2E-V3
+2026-12-28 04:56:27 CET | Completed E2E Shrinking v3 (1B/2B/4B, n=100/lv)
+2026-12-28 04:56:37 CET | Rem ~103m | E2E-V3 ZERO-ORACLE (n=100/lv): 2B 20=69%/10=65%/5=74%/2=62%(59% 0px, 62/64=96.9% cond!), 1B 2=56%(55% 0px) | Launching E2E-V4 (450/lv, 120ep, lr=2.5e-4)
+2026-12-28 05:36:55 CET | Rem ~63m | E2E-V4 ZERO-ORACLE (n=100/lv): 2B 20=70%/10=72%/5=78%/2=77%(75% 0px, 34.1px, S1_miss=20%!) | 4B EP15/120 running
+2026-12-28 05:50:43 CET | Completed E2E Shrinking v4 (1B/2B/4B, n=100/lv)

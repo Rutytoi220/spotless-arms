@@ -24,3 +24,10 @@ distill_frames/
 .DS_Store
 Thumbs.db
 *.swp
+
+# Overnight run local artifacts
+.venv-qwen35/
+logs/
+reports/*failures/
+checkpoints/
+*.pt

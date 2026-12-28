@@ -1,0 +1,77 @@
+{
+  "tier": "1b",
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "arch": "ColorGatedStage1Net (1x1 FiLM color gate on max-salience) -> R7 DeepPixelRefinerNet",
+  "oracle_crops_used": false,
+  "peak_vram_gb": 2.8104,
+  "levels": {
+    "20px": {
+      "n": 100,
+      "oracle_crops_used": false,
+      "stage1_mean_px": 134.62,
+      "stage1_miss_rate": 0.39,
+      "e2e_bbox_hit_rate": 0.6,
+      "e2e_bbox_hit_ci95": [
+        0.502,
+        0.6906
+      ],
+      "e2e_exact_0px_rate": 0.45,
+      "e2e_mean_px": 131.31,
+      "e2e_median_px": 1.26,
+      "e2e_p95_px": 592.02,
+      "classical_snap_mean_px": 131.47,
+      "mean_lat_ms": 19.24
+    },
+    "10px": {
+      "n": 100,
+      "oracle_crops_used": false,
+      "stage1_mean_px": 71.31,
+      "stage1_miss_rate": 0.28,
+      "e2e_bbox_hit_rate": 0.66,
+      "e2e_bbox_hit_ci95": [
+        0.5628,
+        0.7454
+      ],
+      "e2e_exact_0px_rate": 0.54,
+      "e2e_mean_px": 68.57,
+      "e2e_median_px": 0.56,
+      "e2e_p95_px": 346.54,
+      "classical_snap_mean_px": 68.83,
+      "mean_lat_ms": 20.15
+    },
+    "5px": {
+      "n": 100,
+      "oracle_crops_used": false,
+      "stage1_mean_px": 73.08,
+      "stage1_miss_rate": 0.34,
+      "e2e_bbox_hit_rate": 0.62,
+      "e2e_bbox_hit_ci95": [
+        0.5221,
+        0.709
+      ],
+      "e2e_exact_0px_rate": 0.15,
+      "e2e_mean_px": 70.29,
+      "e2e_median_px": 0.45,
+      "e2e_p95_px": 311.22,
+      "classical_snap_mean_px": 70.65,
+      "mean_lat_ms": 18.76
+    },
+    "2px": {
+      "n": 100,
+      "oracle_crops_used": false,
+      "stage1_mean_px": 124.6,
+      "stage1_miss_rate": 0.4,
+      "e2e_bbox_hit_rate": 0.56,
+      "e2e_bbox_hit_ci95": [
+        0.4623,
+        0.6533
+      ],
+      "e2e_exact_0px_rate": 0.55,
+      "e2e_mean_px": 122.82,
+      "e2e_median_px": 0.46,
+      "e2e_p95_px": 590.15,
+      "classical_snap_mean_px": 123.16,
+      "mean_lat_ms": 18.1
+    }
+  }
+}

@@ -1,0 +1,919 @@
+{
+  "tier": "1b",
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "quant": "bf16",
+  "d_model": 1024,
+  "train_rows": 960,
+  "best_val_soft_px": 3.3436,
+  "peak_vram_gb": 2.1956,
+  "elapsed_sec": 100.7,
+  "ladder": {
+    "benchmark": "shrinking_button_ladder",
+    "monitor": {
+      "name": "eDP-1",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.0,
+      "source": "hyprctl"
+    },
+    "samples_per_level": 24,
+    "levels": {
+      "20px": {
+        "button_size_px": 20,
+        "verified_physical_exact_ratio": 1.0,
+        "mean_lat_s12_ms": 0.0,
+        "mean_lat_s123_ms": 1.75,
+        "raw_neural": {
+          "count": 24,
+          "mean_px": 1.8797589389868754,
+          "median_px": 0.24657867607648282,
+          "p90_px": 1.3515119901221313,
+          "p95_px": 1.7117179733263965,
+          "exact_0px_rate": 0.625,
+          "bbox_inside_rate": 0.9583333333333334,
+          "at_1px": 0.8333333333333334,
+          "at_2px": 0.9583333333333334,
+          "at_5px": 0.9583333333333334,
+          "at_10px": 0.9583333333333334,
+          "at_20px": 0.9583333333333334,
+          "at_35px": 0.9583333333333334,
+          "at_50px": 1.0,
+          "failure_taxonomy_top_worst": {
+            "stage3_residual": 9,
+            "exact_match": 11
+          },
+          "top_worst": [
+            {
+              "id": "btn_20px_13",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 35.753,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_1",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 1.767,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_23",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 1.397,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_12",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 1.246,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_19",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.728,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_21",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.716,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_0",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.634,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_7",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.602,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_18",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.538,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_17",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.492,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_8",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.475,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_22",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.452,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_9",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.042,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_15",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.041,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_16",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.041,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_2",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.037,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_5",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.037,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_11",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.036,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_20",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.024,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_20px_3",
+              "split": "test_ood",
+              "category": "button_20px",
+              "err_px": 0.02,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 24,
+          "mean_px": 2.494878748379749,
+          "median_px": 0.7071067811865476,
+          "p90_px": 0.9743199639064586,
+          "p95_px": 3.0838591363828294,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.9583333333333334,
+          "at_1px": 0.875,
+          "at_2px": 0.9166666666666666,
+          "at_5px": 0.9583333333333334,
+          "at_10px": 0.9583333333333334,
+          "at_20px": 0.9583333333333334,
+          "at_35px": 0.9583333333333334,
+          "at_50px": 1.0
+        }
+      },
+      "10px": {
+        "button_size_px": 10,
+        "verified_physical_exact_ratio": 1.0,
+        "mean_lat_s12_ms": 0.0,
+        "mean_lat_s123_ms": 30.35,
+        "raw_neural": {
+          "count": 24,
+          "mean_px": 4.763449794606905,
+          "median_px": 0.09149723278832333,
+          "p90_px": 10.760313156946689,
+          "p95_px": 11.214616141548055,
+          "exact_0px_rate": 0.5416666666666666,
+          "bbox_inside_rate": 0.5833333333333334,
+          "at_1px": 0.5416666666666666,
+          "at_2px": 0.5416666666666666,
+          "at_5px": 0.5833333333333334,
+          "at_10px": 0.7916666666666666,
+          "at_20px": 0.9583333333333334,
+          "at_35px": 1.0,
+          "at_50px": 1.0,
+          "failure_taxonomy_top_worst": {
+            "stage3_residual": 11,
+            "exact_match": 9
+          },
+          "top_worst": [
+            {
+              "id": "btn_10px_9",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 25.501,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_13",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 11.265,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_6",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 10.927,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_17",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 10.37,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_8",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 10.243,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_1",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 9.408,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_10",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 9.248,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_5",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 8.636,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_0",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 6.849,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_11",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 6.596,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_3",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 4.489,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_18",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 0.092,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_21",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 0.091,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_4",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 0.085,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_19",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 0.077,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_16",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 0.077,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_7",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 0.072,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_14",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 0.072,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_23",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 0.072,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_10px_12",
+              "split": "test_ood",
+              "category": "button_10px",
+              "err_px": 0.035,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 24,
+          "mean_px": 2.037509960568451,
+          "median_px": 0.7071067811865476,
+          "p90_px": 2.0615528128088303,
+          "p95_px": 2.4763162151982567,
+          "exact_0px_rate": 0.041666666666666664,
+          "bbox_inside_rate": 0.5833333333333334,
+          "at_1px": 0.6666666666666666,
+          "at_2px": 0.8333333333333334,
+          "at_5px": 0.9583333333333334,
+          "at_10px": 0.9583333333333334,
+          "at_20px": 0.9583333333333334,
+          "at_35px": 1.0,
+          "at_50px": 1.0
+        }
+      },
+      "5px": {
+        "button_size_px": 5,
+        "verified_physical_exact_ratio": 1.0,
+        "mean_lat_s12_ms": 0.0,
+        "mean_lat_s123_ms": 28.09,
+        "raw_neural": {
+          "count": 24,
+          "mean_px": 6.979197389062773,
+          "median_px": 7.338391735157558,
+          "p90_px": 15.341068689392758,
+          "p95_px": 16.006146836765357,
+          "exact_0px_rate": 0.375,
+          "bbox_inside_rate": 0.4166666666666667,
+          "at_1px": 0.4166666666666667,
+          "at_2px": 0.4166666666666667,
+          "at_5px": 0.4166666666666667,
+          "at_10px": 0.5833333333333334,
+          "at_20px": 1.0,
+          "at_35px": 1.0,
+          "at_50px": 1.0,
+          "failure_taxonomy_top_worst": {
+            "stage3_residual": 15,
+            "exact_match": 5
+          },
+          "top_worst": [
+            {
+              "id": "btn_5px_2",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 19.276,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_10",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 16.119,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_6",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 15.367,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_18",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 15.281,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_11",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 14.878,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_13",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 13.16,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_16",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 11.724,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_7",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 11.253,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_20",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 10.936,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_23",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 10.696,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_8",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 7.498,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_5",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 7.357,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_9",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 7.32,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_19",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 5.399,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_21",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 0.674,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_22",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 0.069,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_17",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 0.066,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_14",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 0.065,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_0",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 0.063,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_5px_1",
+              "split": "test_ood",
+              "category": "button_5px",
+              "err_px": 0.062,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 24,
+          "mean_px": 7.048743453926405,
+          "median_px": 4.953166880478719,
+          "p90_px": 15.341068689392758,
+          "p95_px": 18.689795036707057,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.4166666666666667,
+          "at_1px": 0.4166666666666667,
+          "at_2px": 0.4583333333333333,
+          "at_5px": 0.5,
+          "at_10px": 0.5833333333333334,
+          "at_20px": 0.9583333333333334,
+          "at_35px": 1.0,
+          "at_50px": 1.0
+        }
+      },
+      "2px": {
+        "button_size_px": 2,
+        "verified_physical_exact_ratio": 1.0,
+        "mean_lat_s12_ms": 0.0,
+        "mean_lat_s123_ms": 28.87,
+        "raw_neural": {
+          "count": 24,
+          "mean_px": 3.3001352327609226,
+          "median_px": 2.807026887878994,
+          "p90_px": 7.652872916871479,
+          "p95_px": 8.467002070887805,
+          "exact_0px_rate": 0.4166666666666667,
+          "bbox_inside_rate": 0.4583333333333333,
+          "at_1px": 0.4166666666666667,
+          "at_2px": 0.4583333333333333,
+          "at_5px": 0.625,
+          "at_10px": 1.0,
+          "at_20px": 1.0,
+          "at_35px": 1.0,
+          "at_50px": 1.0,
+          "failure_taxonomy_top_worst": {
+            "stage3_residual": 14,
+            "exact_match": 6
+          },
+          "top_worst": [
+            {
+              "id": "btn_2px_15",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 8.593,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_11",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 8.585,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_17",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 7.797,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_10",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 7.316,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_14",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 7.087,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_4",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 7.028,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_9",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 6.722,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_16",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 5.934,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_3",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 5.851,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_12",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 3.585,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_23",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 3.508,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_18",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 3.445,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_21",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 2.169,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_2",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 1.206,
+              "stage1_err_px": 0.0,
+              "bucket": "stage3_residual",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_5",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 0.065,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_7",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 0.064,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_13",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 0.06,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_0",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 0.058,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_8",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 0.035,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            },
+            {
+              "id": "btn_2px_1",
+              "split": "test_ood",
+              "category": "button_2px",
+              "err_px": 0.033,
+              "stage1_err_px": 0.0,
+              "bucket": "exact_match",
+              "edge_clamped": false
+            }
+          ]
+        },
+        "classical_snap_separate": {
+          "count": 24,
+          "mean_px": 3.146620491083842,
+          "median_px": 0.7071067811865476,
+          "p90_px": 7.652872916871479,
+          "p95_px": 8.467002070887805,
+          "exact_0px_rate": 0.0,
+          "bbox_inside_rate": 0.4583333333333333,
+          "at_1px": 0.625,
+          "at_2px": 0.625,
+          "at_5px": 0.625,
+          "at_10px": 1.0,
+          "at_20px": 1.0,
+          "at_35px": 1.0,
+          "at_50px": 1.0
+        }
+      }
+    }
+  }
+}
