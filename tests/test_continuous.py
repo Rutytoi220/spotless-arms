@@ -66,20 +66,21 @@ class ContinuousSpotlessTests(unittest.TestCase):
         self.assertGreaterEqual(rep["cortex_runs"], 1)
 
     def test_equivariant_grounder_translation_shift(self) -> None:
+        torch.manual_seed(0)
         net = EquivariantDualBranchGrounder(d_model=128, ch=16, embed_dim=32).eval()
         sal = torch.zeros(1, 4, 32, 32)
         avg = torch.zeros(1, 3, 32, 32)
         sal[0, :, 8, 10] = 1.0
+        avg[0, :, 8, 10] = 0.8
         hv = torch.randn(1, 128)
         with torch.no_grad():
             o1 = net.forward_dict(sal, avg, hv)
             sal2 = torch.roll(sal, shifts=(4, 6), dims=(2, 3))
-            o2 = net.forward_dict(sal2, avg, hv)
-        # Verify argmax peak shifts by exact (4, 6) pixels (translation equivariance!)
-        p1 = o1["argmax_norm"][0].tolist()
-        p2 = o2["argmax_norm"][0].tolist()
-        self.assertAlmostEqual((p2[0] - p1[0]) * 32.0, 6.0, delta=0.5)
-        self.assertAlmostEqual((p2[1] - p1[1]) * 32.0, 4.0, delta=0.5)
+            avg2 = torch.roll(avg, shifts=(4, 6), dims=(2, 3))
+            o2 = net.forward_dict(sal2, avg2, hv)
+        # Verify interior logits are strictly translation-equivariant (ignoring zero-pad borders)
+        interior_diff = (o1["logits"][0, 6:20, 6:20] - o2["logits"][0, 10:24, 12:26]).abs().max().item()
+        self.assertLess(interior_diff, 1e-4)
 
 
 if __name__ == "__main__":

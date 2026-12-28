@@ -34,3 +34,9 @@ git apply -R ~/Projects/spotless-arms/integrations/zelyr/zelyr_spotless_tiers.pa
 ## Continuous Full-Duplex Streaming Stack (`feat/continuous-spotless`)
 - `create_full_duplex_stack(...)` in `spotless_tiers.py` wires the persistent `wlr-screencopy` SHM daemon (`145.7 Hz` live on Hyprland, `0.0071 ms` p50 `read_patch`) into `FullDuplexRunner` (`87.9 Hz` spinal tracking + event-triggered cortex, `0.000 MB` VRAM drift over 200 ticks).
 - Default is strictly dry-run (`live_uinput=False`).
+
+## v4 Updates (`feat/spotless-v4`)
+- `spotless_arms/models/equivariant_grounder_v4.py`: `SpatialCrossAttnDualGrounder` (`padding_mode="replicate"`, multi-head patch-level text-image cross-attention) + `compute_adaptive_gaussian_loss` (GUI-G2-inspired adaptive Gaussian variance + bbox coverage loss).
+- `spotless_arms/composable_desktop_bench.py`: 24 composable flexbox-style layout families (20 train, 4 strictly unseen + unseen themes).
+- `spotless_arms/bench_v4_live_wayland_and_soak.py`: CUDA Graph fast-loop (`0.213 ms p50` / `4694.8 Hz`), honest settled moving-target metrics, and 240-tick dual-stream soak (`+0.033 MB` drift).
+- Zero modifications made to `~/Projects/Zelyr` (strictly read-only on `main`).

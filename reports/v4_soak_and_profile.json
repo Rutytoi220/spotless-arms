@@ -1,0 +1,72 @@
+{
+  "cuda_graph_fast_loop": {
+    "eager_p50_ms": 0.5372,
+    "eager_p95_ms": 0.636,
+    "eager_eff_hz": 1861.5,
+    "cuda_graph_ok": true,
+    "cuda_graph_error": "",
+    "cuda_graph_p50_ms": 0.213,
+    "cuda_graph_p95_ms": 0.2664,
+    "cuda_graph_eff_hz": 4694.8
+  },
+  "honest_settled_moving_target": {
+    "20px": {
+      "lock_retention_pct": 99.44,
+      "settled_bbox_hit_pct": 100.0,
+      "settled_0px_pct": 100.0,
+      "settled_mean_px": 0.0,
+      "cortex_to_first_motion_ms": 0.0,
+      "jump_settle_time_ms": 25.0
+    },
+    "10px": {
+      "lock_retention_pct": 98.89,
+      "settled_bbox_hit_pct": 100.0,
+      "settled_0px_pct": 100.0,
+      "settled_mean_px": 0.0,
+      "cortex_to_first_motion_ms": 0.0,
+      "jump_settle_time_ms": 33.33
+    },
+    "5px": {
+      "lock_retention_pct": 98.89,
+      "settled_bbox_hit_pct": 100.0,
+      "settled_0px_pct": 0.0,
+      "settled_mean_px": 0.707,
+      "cortex_to_first_motion_ms": 0.0,
+      "jump_settle_time_ms": 50.0
+    },
+    "2px": {
+      "lock_retention_pct": 98.89,
+      "settled_bbox_hit_pct": 100.0,
+      "settled_0px_pct": 100.0,
+      "settled_mean_px": 0.0,
+      "cortex_to_first_motion_ms": 0.0,
+      "jump_settle_time_ms": 50.0
+    }
+  },
+  "joint_full_stack_soak": {
+    "ticks": 240,
+    "live_shm_active": false,
+    "cortex_runs_during_soak": 6,
+    "mode_swaps": 6,
+    "tick_p50_ms": 0.6684,
+    "tick_p95_ms": 0.9538,
+    "tick_p99_ms": 2.47,
+    "effective_hz": 1496.1,
+    "vram_start_mb": 0.0,
+    "vram_steady_mb": 41.441,
+    "vram_peak_mb": 45.418,
+    "vram_final_mb": 0.033,
+    "vram_drift_mb": 0.033
+  },
+  "live_wayland_capture": {
+    "hyprctl_windows_seen": 6,
+    "shm_active": false,
+    "frame_seq": 0,
+    "patch_shape": [
+      64,
+      64,
+      3
+    ],
+    "patch_std": 0.0
+  }
+}
