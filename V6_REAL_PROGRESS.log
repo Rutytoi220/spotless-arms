@@ -1,0 +1,3 @@
+2026-12-28 14:05:12 CET | START v6-real loop | soft_cutoff=16:30 CET (~145 min left) | GPU=11/8188 MiB | disk_free=910G | Atspi=OK | venv_tf=4.57.6 qwen35_tf=5.27.1
+2026-12-28 14:09:16 CET | PHASE 1 BASELINES | affordance_4b=0.650 (dup_icon=0.700 ghost=0.650 dup_text=0.600) | ScreenSpot-Pro v6_4b=0.000 (1087px mean — Cairo conv cannot read real UIs!) | Atspi=OK (149ms, visited=71) | running GUI-G2-3B NF4 teacher eval
+2026-12-28 14:37:49 CET | GUI-G2-3B NF4 ScreenSpot-Pro (n=60, 1280px) | overall=0.133 text=0.177 icon=0.077 mean=527.0 med=227.1 vram=3.18GB | ~112 min left

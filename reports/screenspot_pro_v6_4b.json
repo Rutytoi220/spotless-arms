@@ -1,0 +1,17 @@
+{
+  "tier": "4b",
+  "dataset": "likaixin/ScreenSpot-Pro (read-only stratified slice)",
+  "n": 150,
+  "overall_hit": 0.0,
+  "overall_ci95": [
+    0.0,
+    0.025
+  ],
+  "text_hit": 0.0,
+  "text_n": 72,
+  "icon_hit": 0.0,
+  "icon_n": 78,
+  "mean_px": 1087.2,
+  "median_px": 1110.5,
+  "p95_px": 2024.4
+}

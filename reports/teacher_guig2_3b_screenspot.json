@@ -1,0 +1,20 @@
+{
+  "model_id": "inclusionAI/GUI-G2-3B",
+  "quant": "nf4",
+  "max_img_dim": 1280,
+  "n": 60,
+  "parsed_rate": 1.0,
+  "overall_hit": 0.1333,
+  "overall_ci95": [
+    0.0691,
+    0.2417
+  ],
+  "text_hit": 0.1765,
+  "text_n": 34,
+  "icon_hit": 0.0769,
+  "icon_n": 26,
+  "mean_px": 527.0,
+  "median_px": 227.1,
+  "mean_latency_ms": 17429.6,
+  "peak_vram_gb": 3.1826
+}

@@ -1,0 +1,44 @@
+{
+  "tier": "4b",
+  "overall_n": 120,
+  "overall_hit_rate": 0.65,
+  "overall_ci95": [
+    0.5612,
+    0.7295
+  ],
+  "by_category": {
+    "dup_text": {
+      "n": 40,
+      "clickable_hit_rate": 0.6,
+      "ci95": [
+        0.446,
+        0.7365
+      ],
+      "decoy_hit_rate": 0.25,
+      "mean_px": 111.42,
+      "median_px": 23.18
+    },
+    "dup_icon": {
+      "n": 40,
+      "clickable_hit_rate": 0.7,
+      "ci95": [
+        0.5457,
+        0.8193
+      ],
+      "decoy_hit_rate": 0.125,
+      "mean_px": 91.66,
+      "median_px": 1.07
+    },
+    "ghost_dis": {
+      "n": 40,
+      "clickable_hit_rate": 0.65,
+      "ci95": [
+        0.4951,
+        0.7787
+      ],
+      "decoy_hit_rate": 0.1,
+      "mean_px": 93.16,
+      "median_px": 43.72
+    }
+  }
+}
