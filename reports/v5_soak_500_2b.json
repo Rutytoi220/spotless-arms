@@ -1,0 +1,86 @@
+{
+  "capture_cold_ms": 214.8,
+  "capture_warm_ms": 5.31,
+  "capture_backend": "synthetic",
+  "locate_cold_ms": 12456.5,
+  "ticks": 500,
+  "p50_ms": 3.29,
+  "p95_ms": 82.87,
+  "p99_ms": 92.06,
+  "alloc_tick50_mb": 4233.7,
+  "alloc_tick500_mb": 4233.7,
+  "alloc_drift_50_to_500_mb": 0.0,
+  "peak_mb": 4304.53,
+  "curve": [
+    {
+      "tick": 50,
+      "alloc_mb": 4233.7,
+      "res_mb": 4352.0,
+      "peak_mb": 4304.53,
+      "nvsmi_mb": 4499
+    },
+    {
+      "tick": 100,
+      "alloc_mb": 4233.7,
+      "res_mb": 4352.0,
+      "peak_mb": 4304.53,
+      "nvsmi_mb": 4499
+    },
+    {
+      "tick": 150,
+      "alloc_mb": 4233.7,
+      "res_mb": 4352.0,
+      "peak_mb": 4304.53,
+      "nvsmi_mb": 4499
+    },
+    {
+      "tick": 200,
+      "alloc_mb": 4233.7,
+      "res_mb": 4352.0,
+      "peak_mb": 4304.53,
+      "nvsmi_mb": 4499
+    },
+    {
+      "tick": 250,
+      "alloc_mb": 4233.7,
+      "res_mb": 4352.0,
+      "peak_mb": 4304.53,
+      "nvsmi_mb": 4499
+    },
+    {
+      "tick": 300,
+      "alloc_mb": 4233.7,
+      "res_mb": 4352.0,
+      "peak_mb": 4304.53,
+      "nvsmi_mb": 4499
+    },
+    {
+      "tick": 350,
+      "alloc_mb": 4233.7,
+      "res_mb": 4352.0,
+      "peak_mb": 4304.53,
+      "nvsmi_mb": 4499
+    },
+    {
+      "tick": 400,
+      "alloc_mb": 4233.7,
+      "res_mb": 4352.0,
+      "peak_mb": 4304.53,
+      "nvsmi_mb": 4499
+    },
+    {
+      "tick": 450,
+      "alloc_mb": 4233.7,
+      "res_mb": 4352.0,
+      "peak_mb": 4304.53,
+      "nvsmi_mb": 4499
+    },
+    {
+      "tick": 500,
+      "alloc_mb": 4233.7,
+      "res_mb": 4352.0,
+      "peak_mb": 4304.53,
+      "nvsmi_mb": 4499
+    }
+  ]
+}

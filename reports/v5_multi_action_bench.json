@@ -1,0 +1,65 @@
+{
+  "n_steps": 7,
+  "steps_passed": 7,
+  "chain_complete": true,
+  "mean_err_px": 0.0,
+  "total_ms": 0.048,
+  "steps": [
+    {
+      "step_id": "open_panel",
+      "action": "left_click",
+      "allowed": true,
+      "err_px": 0.0,
+      "bbox_inside": true,
+      "step_ok": true
+    },
+    {
+      "step_id": "drag_slider",
+      "action": "drag",
+      "allowed": true,
+      "err_px": 0.0,
+      "bbox_inside": true,
+      "step_ok": true
+    },
+    {
+      "step_id": "scroll_list",
+      "action": "scroll",
+      "allowed": true,
+      "err_px": 0.0,
+      "bbox_inside": true,
+      "step_ok": true
+    },
+    {
+      "step_id": "click_tiny_5px",
+      "action": "left_click",
+      "allowed": true,
+      "err_px": 0.0,
+      "bbox_inside": true,
+      "step_ok": true
+    },
+    {
+      "step_id": "right_click_row",
+      "action": "right_click",
+      "allowed": true,
+      "err_px": 0.0,
+      "bbox_inside": true,
+      "step_ok": true
+    },
+    {
+      "step_id": "pick_ctx_item",
+      "action": "left_click",
+      "allowed": true,
+      "err_px": 0.0,
+      "bbox_inside": true,
+      "step_ok": true
+    },
+    {
+      "step_id": "dbl_click_file",
+      "action": "double_click",
+      "allowed": true,
+      "err_px": 0.0,
+      "bbox_inside": true,
+      "step_ok": true
+    }
+  ]
+}

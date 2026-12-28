@@ -40,3 +40,9 @@ git apply -R ~/Projects/spotless-arms/integrations/zelyr/zelyr_spotless_tiers.pa
 - `spotless_arms/composable_desktop_bench.py`: 24 composable flexbox-style layout families (20 train, 4 strictly unseen + unseen themes).
 - `spotless_arms/bench_v4_live_wayland_and_soak.py`: CUDA Graph fast-loop (`0.213 ms p50` / `4694.8 Hz`), honest settled moving-target metrics, and 240-tick dual-stream soak (`+0.033 MB` drift).
 - Zero modifications made to `~/Projects/Zelyr` (strictly read-only on `main`).
+
+## v5 Updates (`feat/spotless-v5`)
+- `spotless_arms/capture/wlr_screencopy_daemon.c`: Dynamic `wl_output` selection (`argv[2]` / `SPOTLESS_OUTPUT_INDEX`) matching `hyprctl monitors -j` order.
+- `spotless_arms/safety.py`: Pre-live `SafetyGate` (default-deny window allowlist, dangerous hotkey blocklist, `SIGUSR1` + `(0,0)` corner kill-switch, bounds clamp, rate limit, drag speed cap, `type_text` sanitization, dry-run preview PNG overlay).
+- `spotless_arms/multi_action_bench.py`: 7-step interactive GUI workflow benchmark (`7/7` pass, software hit-test only).
+- Zero modifications made to `~/Projects/Zelyr` (strictly read-only on `main`).

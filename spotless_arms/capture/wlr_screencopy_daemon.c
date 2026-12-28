@@ -188,13 +188,19 @@ static const struct zwlr_screencopy_frame_v1_listener g_frame_listener = {
     .buffer_done = frame_buffer_done,
 };
 
+static uint32_t g_output_target_idx = 0;
+static uint32_t g_output_seen_idx = 0;
+
 static void reg_global(void *data, struct wl_registry *reg, uint32_t name,
                        const char *iface, uint32_t version) {
     (void)data;
     if (strcmp(iface, wl_shm_interface.name) == 0 && !g_shm) {
         g_shm = wl_registry_bind(reg, name, &wl_shm_interface, 1);
-    } else if (strcmp(iface, wl_output_interface.name) == 0 && !g_output) {
-        g_output = wl_registry_bind(reg, name, &wl_output_interface, 1);
+    } else if (strcmp(iface, wl_output_interface.name) == 0) {
+        if (!g_output && g_output_seen_idx == g_output_target_idx) {
+            g_output = wl_registry_bind(reg, name, &wl_output_interface, 1);
+        }
+        g_output_seen_idx++;
     } else if (strcmp(iface, zwlr_screencopy_manager_v1_interface.name) == 0 && !g_screencopy_mgr) {
         uint32_t v = version >= 3 ? 3 : version;
         g_screencopy_mgr = wl_registry_bind(reg, name, &zwlr_screencopy_manager_v1_interface, v);
@@ -212,6 +218,13 @@ static const struct wl_registry_listener g_reg_listener = {
 
 int main(int argc, char **argv) {
     if (argc > 1 && argv[1][0] != '\0') g_shm_path = argv[1];
+    if (argc > 2 && argv[2][0] != '\0') {
+        long idx = strtol(argv[2], NULL, 10);
+        if (idx >= 0) g_output_target_idx = (uint32_t)idx;
+    } else if (getenv("SPOTLESS_OUTPUT_INDEX")) {
+        long idx = strtol(getenv("SPOTLESS_OUTPUT_INDEX"), NULL, 10);
+        if (idx >= 0) g_output_target_idx = (uint32_t)idx;
+    }
     signal(SIGTERM, on_sig);
     signal(SIGINT, on_sig);
 

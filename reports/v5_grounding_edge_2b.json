@@ -1,0 +1,64 @@
+{
+  "tier": "2b",
+  "peak_vram_gb": 4.1702,
+  "val_seen": {
+    "n": 120,
+    "bbox_hit_rate": 0.575,
+    "bbox_hit_ci95": [
+      0.4856,
+      0.6598
+    ],
+    "exact_0px_rate": 0.0583,
+    "mean_px": 86.38,
+    "median_px": 5.39,
+    "p95_px": 390.62
+  },
+  "val_seen_shift_roll_48_32": {
+    "n": 120,
+    "bbox_hit_rate": 0.5667,
+    "bbox_hit_ci95": [
+      0.4773,
+      0.6519
+    ],
+    "exact_0px_rate": 0.0583,
+    "mean_px": 86.37,
+    "median_px": 5.39,
+    "p95_px": 390.62
+  },
+  "val_seen_shift_clip_dark_48_32": {
+    "n": 120,
+    "bbox_hit_rate": 0.475,
+    "bbox_hit_ci95": [
+      0.3878,
+      0.5637
+    ],
+    "exact_0px_rate": 0.0417,
+    "mean_px": 106.65,
+    "median_px": 8.6,
+    "p95_px": 420.53
+  },
+  "val_seen_shift_clip_edge_48_32": {
+    "n": 120,
+    "bbox_hit_rate": 0.5583,
+    "bbox_hit_ci95": [
+      0.469,
+      0.644
+    ],
+    "exact_0px_rate": 0.05,
+    "mean_px": 83.39,
+    "median_px": 5.39,
+    "p95_px": 385.9
+  },
+  "test_unseen": {
+    "n": 120,
+    "bbox_hit_rate": 0.325,
+    "bbox_hit_ci95": [
+      0.2478,
+      0.4131
+    ],
+    "exact_0px_rate": 0.0417,
+    "mean_px": 102.4,
+    "median_px": 8.49,
+    "p95_px": 384.4
+  }
+}
