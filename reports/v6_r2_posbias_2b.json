@@ -1,0 +1,581 @@
+{
+  "tier": "2b",
+  "arch": "SpatialCrossAttnPosBiasGrounder",
+  "peak_vram_gb": 4.1761,
+  "val_seen": {
+    "n": 120,
+    "bbox_hit_rate": 0.8083,
+    "bbox_hit_ci95": [
+      0.7288,
+      0.8687
+    ],
+    "exact_0px_rate": 0.0583,
+    "mean_px": 14.84,
+    "median_px": 3.16,
+    "p95_px": 107.35
+  },
+  "val_seen_shift_clip_dark_48_32": {
+    "n": 120,
+    "bbox_hit_rate": 0.5417,
+    "bbox_hit_ci95": [
+      0.4526,
+      0.6281
+    ],
+    "exact_0px_rate": 0.05,
+    "mean_px": 42.65,
+    "median_px": 6.32,
+    "p95_px": 167.03
+  },
+  "val_seen_shift_clip_edge_48_32": {
+    "n": 120,
+    "bbox_hit_rate": 0.6833,
+    "bbox_hit_ci95": [
+      0.5955,
+      0.7598
+    ],
+    "exact_0px_rate": 0.05,
+    "mean_px": 27.28,
+    "median_px": 3.61,
+    "p95_px": 150.22
+  },
+  "test_unseen": {
+    "n": 120,
+    "bbox_hit_rate": 0.5333,
+    "bbox_hit_ci95": [
+      0.4444,
+      0.6202
+    ],
+    "exact_0px_rate": 0.0583,
+    "mean_px": 18.65,
+    "median_px": 5.0,
+    "p95_px": 108.68
+  },
+  "top25_unseen_distractor_rate": 0.48,
+  "top25_unseen_failures": [
+    {
+      "archetype": "audio_mixer",
+      "theme": "catppuccin",
+      "prompt": "Click the muted 5x5 dot in top left",
+      "kind": "dot",
+      "size": [
+        5.0,
+        5.0
+      ],
+      "gt_xy": [
+        218.5,
+        46.5
+      ],
+      "pred_xy": [
+        70.0,
+        98.0
+      ],
+      "err_px": 157.2,
+      "hit_distractor": true,
+      "conf": 0.2265
+    },
+    {
+      "archetype": "tiled_multimonitor_hud",
+      "theme": "solarized",
+      "prompt": "Click the Apply button in top center",
+      "kind": "dot",
+      "size": [
+        60.0,
+        24.0
+      ],
+      "gt_xy": [
+        299.0,
+        91.0
+      ],
+      "pred_xy": [
+        430.0,
+        122.0
+      ],
+      "err_px": 134.6,
+      "hit_distractor": true,
+      "conf": 0.0315
+    },
+    {
+      "archetype": "audio_mixer",
+      "theme": "solarized",
+      "prompt": "Click the danger 5x5 close_x in middle center",
+      "kind": "close_x",
+      "size": [
+        5.0,
+        5.0
+      ],
+      "gt_xy": [
+        213.5,
+        217.5
+      ],
+      "pred_xy": [
+        342.0,
+        242.0
+      ],
+      "err_px": 130.8,
+      "hit_distractor": false,
+      "conf": 0.1755
+    },
+    {
+      "archetype": "tiled_multimonitor_hud",
+      "theme": "solarized",
+      "prompt": "Click the Open button in top center",
+      "kind": "dot",
+      "size": [
+        60.0,
+        24.0
+      ],
+      "gt_xy": [
+        255.0,
+        95.0
+      ],
+      "pred_xy": [
+        370.0,
+        110.0
+      ],
+      "err_px": 116.0,
+      "hit_distractor": true,
+      "conf": 0.0302
+    },
+    {
+      "archetype": "kanban_board",
+      "theme": "catppuccin",
+      "prompt": "Click the Next button in top center",
+      "kind": "dot",
+      "size": [
+        48.0,
+        22.0
+      ],
+      "gt_xy": [
+        292.0,
+        78.0
+      ],
+      "pred_xy": [
+        402.0,
+        70.0
+      ],
+      "err_px": 110.3,
+      "hit_distractor": false,
+      "conf": 0.0387
+    },
+    {
+      "archetype": "kanban_board",
+      "theme": "solarized",
+      "prompt": "Click the muted 20x20 dot in bottom center",
+      "kind": "dot",
+      "size": [
+        20.0,
+        20.0
+      ],
+      "gt_xy": [
+        240.0,
+        334.0
+      ],
+      "pred_xy": [
+        346.0,
+        310.0
+      ],
+      "err_px": 108.7,
+      "hit_distractor": false,
+      "conf": 0.0561
+    },
+    {
+      "archetype": "audio_mixer",
+      "theme": "solarized",
+      "prompt": "Click the Mute button in middle right",
+      "kind": "toggle",
+      "size": [
+        48.0,
+        22.0
+      ],
+      "gt_xy": [
+        548.0,
+        243.0
+      ],
+      "pred_xy": [
+        442.0,
+        258.0
+      ],
+      "err_px": 107.1,
+      "hit_distractor": true,
+      "conf": 0.0444
+    },
+    {
+      "archetype": "kanban_board",
+      "theme": "solarized",
+      "prompt": "Click the danger 2x2 close_x in top left",
+      "kind": "close_x",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "gt_xy": [
+        57.0,
+        101.0
+      ],
+      "pred_xy": [
+        158.0,
+        90.0
+      ],
+      "err_px": 101.6,
+      "hit_distractor": false,
+      "conf": 0.2275
+    },
+    {
+      "archetype": "node_inspector",
+      "theme": "catppuccin",
+      "prompt": "Click the muted 5x5 dot in top center",
+      "kind": "dot",
+      "size": [
+        5.0,
+        5.0
+      ],
+      "gt_xy": [
+        386.5,
+        112.5
+      ],
+      "pred_xy": [
+        310.0,
+        178.0
+      ],
+      "err_px": 100.7,
+      "hit_distractor": false,
+      "conf": 0.1381
+    },
+    {
+      "archetype": "node_inspector",
+      "theme": "solarized",
+      "prompt": "Click the danger 16x16 close_x in top left",
+      "kind": "close_x",
+      "size": [
+        16.0,
+        16.0
+      ],
+      "gt_xy": [
+        208.0,
+        71.0
+      ],
+      "pred_xy": [
+        134.0,
+        138.0
+      ],
+      "err_px": 99.8,
+      "hit_distractor": true,
+      "conf": 0.0638
+    },
+    {
+      "archetype": "audio_mixer",
+      "theme": "catppuccin",
+      "prompt": "Click the accent 2x2 dot in middle right",
+      "kind": "dot",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "gt_xy": [
+        506.0,
+        253.0
+      ],
+      "pred_xy": [
+        462.0,
+        206.0
+      ],
+      "err_px": 64.4,
+      "hit_distractor": false,
+      "conf": 0.1188
+    },
+    {
+      "archetype": "kanban_board",
+      "theme": "catppuccin",
+      "prompt": "Click the ok 20x20 toggle in middle left",
+      "kind": "toggle",
+      "size": [
+        20.0,
+        20.0
+      ],
+      "gt_xy": [
+        222.0,
+        223.0
+      ],
+      "pred_xy": [
+        162.0,
+        226.0
+      ],
+      "err_px": 60.1,
+      "hit_distractor": true,
+      "conf": 0.0705
+    },
+    {
+      "archetype": "tiled_multimonitor_hud",
+      "theme": "catppuccin",
+      "prompt": "Click the Run button in middle left",
+      "kind": "dot",
+      "size": [
+        60.0,
+        24.0
+      ],
+      "gt_xy": [
+        75.0,
+        156.0
+      ],
+      "pred_xy": [
+        62.0,
+        214.0
+      ],
+      "err_px": 59.4,
+      "hit_distractor": true,
+      "conf": 0.0256
+    },
+    {
+      "archetype": "audio_mixer",
+      "theme": "catppuccin",
+      "prompt": "Click the Open button in top center",
+      "kind": "button",
+      "size": [
+        48.0,
+        22.0
+      ],
+      "gt_xy": [
+        307.0,
+        113.0
+      ],
+      "pred_xy": [
+        358.0,
+        130.0
+      ],
+      "err_px": 53.8,
+      "hit_distractor": true,
+      "conf": 0.0184
+    },
+    {
+      "archetype": "tiled_multimonitor_hud",
+      "theme": "solarized",
+      "prompt": "Click the danger 20x20 close_x in middle left",
+      "kind": "close_x",
+      "size": [
+        20.0,
+        20.0
+      ],
+      "gt_xy": [
+        182.0,
+        266.0
+      ],
+      "pred_xy": [
+        194.0,
+        218.0
+      ],
+      "err_px": 49.5,
+      "hit_distractor": false,
+      "conf": 0.0488
+    },
+    {
+      "archetype": "kanban_board",
+      "theme": "catppuccin",
+      "prompt": "Click the muted 16x16 close_x in middle right",
+      "kind": "close_x",
+      "size": [
+        16.0,
+        16.0
+      ],
+      "gt_xy": [
+        534.0,
+        232.0
+      ],
+      "pred_xy": [
+        510.0,
+        190.0
+      ],
+      "err_px": 48.4,
+      "hit_distractor": true,
+      "conf": 0.0786
+    },
+    {
+      "archetype": "tiled_multimonitor_hud",
+      "theme": "catppuccin",
+      "prompt": "Click the Share button in bottom center",
+      "kind": "dot",
+      "size": [
+        48.0,
+        22.0
+      ],
+      "gt_xy": [
+        335.0,
+        363.0
+      ],
+      "pred_xy": [
+        382.0,
+        354.0
+      ],
+      "err_px": 47.9,
+      "hit_distractor": false,
+      "conf": 0.016
+    },
+    {
+      "archetype": "audio_mixer",
+      "theme": "catppuccin",
+      "prompt": "Click the muted 20x20 dot in bottom right",
+      "kind": "dot",
+      "size": [
+        20.0,
+        20.0
+      ],
+      "gt_xy": [
+        448.0,
+        356.0
+      ],
+      "pred_xy": [
+        490.0,
+        342.0
+      ],
+      "err_px": 44.3,
+      "hit_distractor": true,
+      "conf": 0.1066
+    },
+    {
+      "archetype": "kanban_board",
+      "theme": "catppuccin",
+      "prompt": "Click the accent 2x2 dot in top left",
+      "kind": "dot",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "gt_xy": [
+        174.0,
+        133.0
+      ],
+      "pred_xy": [
+        194.0,
+        94.0
+      ],
+      "err_px": 43.8,
+      "hit_distractor": false,
+      "conf": 0.1062
+    },
+    {
+      "archetype": "kanban_board",
+      "theme": "solarized",
+      "prompt": "Click the accent 10x10 dot in middle left",
+      "kind": "dot",
+      "size": [
+        10.0,
+        10.0
+      ],
+      "gt_xy": [
+        233.0,
+        230.0
+      ],
+      "pred_xy": [
+        190.0,
+        230.0
+      ],
+      "err_px": 43.0,
+      "hit_distractor": true,
+      "conf": 0.1798
+    },
+    {
+      "archetype": "tiled_multimonitor_hud",
+      "theme": "solarized",
+      "prompt": "Click the muted 2x2 dot in middle left",
+      "kind": "dot",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "gt_xy": [
+        115.0,
+        204.0
+      ],
+      "pred_xy": [
+        82.0,
+        202.0
+      ],
+      "err_px": 33.1,
+      "hit_distractor": false,
+      "conf": 0.1772
+    },
+    {
+      "archetype": "audio_mixer",
+      "theme": "solarized",
+      "prompt": "Click the Share button in middle right",
+      "kind": "toggle",
+      "size": [
+        60.0,
+        24.0
+      ],
+      "gt_xy": [
+        551.0,
+        252.0
+      ],
+      "pred_xy": [
+        522.0,
+        238.0
+      ],
+      "err_px": 32.2,
+      "hit_distractor": true,
+      "conf": 0.0222
+    },
+    {
+      "archetype": "node_inspector",
+      "theme": "catppuccin",
+      "prompt": "Click the accent 2x2 dot in middle right",
+      "kind": "dot",
+      "size": [
+        2.0,
+        2.0
+      ],
+      "gt_xy": [
+        606.0,
+        184.0
+      ],
+      "pred_xy": [
+        582.0,
+        170.0
+      ],
+      "err_px": 27.8,
+      "hit_distractor": false,
+      "conf": 0.142
+    },
+    {
+      "archetype": "node_inspector",
+      "theme": "solarized",
+      "prompt": "Click the Reset button in top right",
+      "kind": "toggle",
+      "size": [
+        60.0,
+        24.0
+      ],
+      "gt_xy": [
+        485.0,
+        142.0
+      ],
+      "pred_xy": [
+        498.0,
+        130.0
+      ],
+      "err_px": 17.7,
+      "hit_distractor": false,
+      "conf": 0.0614
+    },
+    {
+      "archetype": "node_inspector",
+      "theme": "catppuccin",
+      "prompt": "Click the accent 10x10 dot in top right",
+      "kind": "dot",
+      "size": [
+        10.0,
+        10.0
+      ],
+      "gt_xy": [
+        500.0,
+        84.0
+      ],
+      "pred_xy": [
+        498.0,
+        70.0
+      ],
+      "err_px": 14.1,
+      "hit_distractor": false,
+      "conf": 0.3463
+    }
+  ]
+}

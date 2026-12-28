@@ -1,0 +1,58 @@
+{
+  "tier": "2b",
+  "stage1_ckpt": "checkpoints/v6_r3_posbias_scaled_2b.pt",
+  "crop_size": 48,
+  "peak_vram_gb": 4.1269,
+  "val_seen": {
+    "n": 120,
+    "stage1_recall_in_crop": 0.8917,
+    "stage1": {
+      "bbox_hit": 0.8417,
+      "ci95": [
+        0.7659,
+        0.8962
+      ],
+      "exact_0px": 0.05,
+      "mean_px": 13.74,
+      "median_px": 3.0,
+      "p95_px": 106.3
+    },
+    "e2e_stage1_plus_stage2": {
+      "bbox_hit": 0.8917,
+      "ci95": [
+        0.8234,
+        0.9356
+      ],
+      "exact_0px": 0.1333,
+      "mean_px": 12.68,
+      "median_px": 1.58,
+      "p95_px": 104.71
+    }
+  },
+  "test_unseen": {
+    "n": 120,
+    "stage1_recall_in_crop": 0.8833,
+    "stage1": {
+      "bbox_hit": 0.6083,
+      "ci95": [
+        0.5189,
+        0.691
+      ],
+      "exact_0px": 0.05,
+      "mean_px": 14.13,
+      "median_px": 4.24,
+      "p95_px": 101.6
+    },
+    "e2e_stage1_plus_stage2": {
+      "bbox_hit": 0.85,
+      "ci95": [
+        0.7753,
+        0.903
+      ],
+      "exact_0px": 0.1333,
+      "mean_px": 12.13,
+      "median_px": 1.0,
+      "p95_px": 96.17
+    }
+  }
+}

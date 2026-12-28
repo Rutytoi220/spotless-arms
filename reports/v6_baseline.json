@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-12-28 12:59:46 CET",
+  "soft_cutoff": "2026-12-28 16:30:00 CET",
+  "arms_base": "feat/spotless-v5 (8d4dcd4)",
+  "spotless_base": "main (0fe28e4) -> feat/arms-v5-bridge (c66f227)",
+  "v4_grounding_2b": {
+    "val_seen": 0.5583,
+    "shift_roll": 0.5583,
+    "shift_clip_dark": 0.4833,
+    "test_unseen": 0.4167
+  },
+  "v5_grounding_edge_2b": {
+    "val_seen": 0.575,
+    "shift_roll": 0.5667,
+    "shift_clip_dark": 0.475,
+    "shift_clip_edge": 0.5583,
+    "test_unseen": 0.325
+  },
+  "v5_soak_500_2b": {
+    "capture_warm_ms": 5.31,
+    "p50_ms": 3.29,
+    "p95_ms": 82.87,
+    "p99_ms": 92.06,
+    "drift_50_to_500_mb": 0.0,
+    "peak_mb": 4304.53
+  }
+}

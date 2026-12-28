@@ -1,0 +1,7 @@
+2026-12-28 12:59:46 CET | START v6 loop | soft_cutoff=16:30 CET (~210 min left) | GPU=11/8188 MiB | disk_free=910G | tests=12/12+7/7 PASS
+2026-12-28 13:07:41 CET | V6-R1 (0% roll aug, replicate pad) | seen=0.550 roll=0.550 clip_dark=0.450 clip_edge=0.558 unseen=0.375 distractor=17/25 | ~197 min left
+2026-12-28 13:15:16 CET | V6-R2-POS (PosBias) | seen=0.808 clip_edge=0.683 clip_dark=0.542 unseen=0.533 distractor=12/25 | ~195 min left
+2026-12-28 13:39:01 CET | V6-R3 (PosBias 2000 ch96) | seen=0.842 clip_edge=0.800 clip_dark=0.700 unseen=0.608 distractor=7/25 | ~170 min left
+2026-12-28 13:40:26 CET | V6-S12 (S1+S2 zero-oracle E2E 2B) | seen=0.892(1.6px) unseen=0.850(0px=0.133) | ~169 min left
+2026-12-28 13:44:14 CET | V6-S12 crop ablate | c48: seen=0.892 unseen=0.850(0px=0.133) | c64: seen=0.892(0px=0.233) unseen=0.800(0px=0.200) | c96: seen=0.883 unseen=0.792 | ~165 min left
+2026-12-28 13:59:34 CET | V6-4B (PosBias+S12 c48) | S1: seen=0.842 unseen=0.625 | S1+S2: seen=0.900(0px=0.158) unseen=0.842(0px=0.150) | ~150 min left

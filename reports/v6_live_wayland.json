@@ -1,0 +1,48 @@
+{
+  "monitors": [
+    {
+      "name": "eDP-1",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "focused": true
+    },
+    {
+      "name": "DP-1",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "focused": false
+    }
+  ],
+  "capture_backend": "wlr_screencopy_shm",
+  "capture_full_ms": 5.652,
+  "capture_patch_ms": 0.0926,
+  "live_frame_shape": [
+    1080,
+    1920,
+    3
+  ],
+  "live_frame_std": 40.19,
+  "patch_shape": [
+    64,
+    64,
+    3
+  ],
+  "coord_roundtrip": {
+    "1920x1080": {
+      "gt": [
+        1403.52,
+        451.44
+      ],
+      "roundtrip_err_px": 0.0
+    },
+    "3000x1920": {
+      "gt": [
+        2193.0,
+        802.56
+      ],
+      "roundtrip_err_px": 0.0
+    }
+  }
+}
