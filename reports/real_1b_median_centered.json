@@ -1,0 +1,41 @@
+{
+  "tier": "1b",
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "norm_mode": "median_centered",
+  "train_count": 240,
+  "eval_count": 120,
+  "peak_vram_gb": 1.6095,
+  "oracle_crops_used": false,
+  "val_seen_arch": {
+    "n": 120,
+    "bbox_hit_rate": 0.0,
+    "bbox_hit_ci95": [
+      0.0,
+      0.031
+    ],
+    "exact_0px_rate": 0.0,
+    "at_10px": 0.0,
+    "at_20px": 0.0917,
+    "mean_px": 78.923,
+    "median_px": 60.147,
+    "p95_px": 196.166,
+    "mean_lat_ms": 2.76,
+    "oracle_crops_used": false
+  },
+  "test_unseen_arch": {
+    "n": 120,
+    "bbox_hit_rate": 0.0083,
+    "bbox_hit_ci95": [
+      0.0015,
+      0.0457
+    ],
+    "exact_0px_rate": 0.0,
+    "at_10px": 0.0,
+    "at_20px": 0.0083,
+    "mean_px": 92.558,
+    "median_px": 78.362,
+    "p95_px": 213.119,
+    "mean_lat_ms": 2.98,
+    "oracle_crops_used": false
+  }
+}

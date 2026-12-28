@@ -1,0 +1,43 @@
+{
+  "tier": "2b",
+  "model_id": "Qwen/Qwen3.5-2B",
+  "arch": "CoordConvUNetFiLM (8ch: raw+med+xy, 256x168)",
+  "train_count": 800,
+  "eval_count": 120,
+  "peak_vram_gb": 4.1444,
+  "oracle_crops_used": false,
+  "val_seen_arch": {
+    "n": 120,
+    "bbox_hit_rate": 0.7583,
+    "bbox_hit_ci95": [
+      0.6745,
+      0.8261
+    ],
+    "exact_0px_rate": 0.3,
+    "at_5px": 0.75,
+    "at_10px": 0.8083,
+    "at_20px": 0.85,
+    "mean_px": 8.171,
+    "median_px": 1.493,
+    "p95_px": 54.777,
+    "mean_lat_ms": 5.67,
+    "oracle_crops_used": false
+  },
+  "test_unseen_arch": {
+    "n": 120,
+    "bbox_hit_rate": 0.0583,
+    "bbox_hit_ci95": [
+      0.0285,
+      0.1155
+    ],
+    "exact_0px_rate": 0.0,
+    "at_5px": 0.05,
+    "at_10px": 0.0667,
+    "at_20px": 0.1167,
+    "mean_px": 111.562,
+    "median_px": 108.689,
+    "p95_px": 274.181,
+    "mean_lat_ms": 5.62,
+    "oracle_crops_used": false
+  }
+}

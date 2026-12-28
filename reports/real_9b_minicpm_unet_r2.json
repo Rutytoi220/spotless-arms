@@ -1,0 +1,42 @@
+{
+  "tier": "9b_fallback",
+  "model_id": "openbmb/MiniCPM-V-2_6",
+  "d_model": 3584,
+  "load_vram_gb": 6.4979,
+  "peak_vram_gb": 6.4979,
+  "oracle_crops_used": false,
+  "val_seen_arch": {
+    "n": 120,
+    "bbox_hit_rate": 0.825,
+    "bbox_hit_ci95": [
+      0.7472,
+      0.8826
+    ],
+    "exact_0px_rate": 0.225,
+    "at_5px": 0.8,
+    "at_10px": 0.85,
+    "at_20px": 0.8833,
+    "mean_px": 6.631,
+    "median_px": 1.228,
+    "p95_px": 38.068,
+    "mean_lat_ms": 5.62,
+    "oracle_crops_used": false
+  },
+  "test_unseen_arch": {
+    "n": 120,
+    "bbox_hit_rate": 0.05,
+    "bbox_hit_ci95": [
+      0.0231,
+      0.1048
+    ],
+    "exact_0px_rate": 0.0083,
+    "at_5px": 0.025,
+    "at_10px": 0.0833,
+    "at_20px": 0.0833,
+    "mean_px": 131.475,
+    "median_px": 126.524,
+    "p95_px": 253.91,
+    "mean_lat_ms": 5.54,
+    "oracle_crops_used": false
+  }
+}
