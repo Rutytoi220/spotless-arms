@@ -81,3 +81,9 @@ uv run python -m spotless_arms.train_motor_head --mode mixed --manifest demos/ma
 ```bash
 uv run python -m unittest discover -s tests -v
 ```
+
+## One-Line Install
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Rutytoi220/spotless-arms/feat/spotless-v6-real/install.sh | bash
+```
